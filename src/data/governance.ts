@@ -43,7 +43,7 @@ export const GOVERNANCE_DATA: Record<string, GovernanceSection> = {
   "board-of-governance": {
     id: "board-of-governance",
     title: "Board of Governance",
-    badge: "Apex Leadership",
+    badge: "Board & Administration",
     description: "The governing body responsible for institutional management, strategic planning, and financial oversight under Dashmesh Charitable Trust.",
     items: [
       { name: "S. Baljeet Singh", designation: "Chairman", role: "Presidential Administration" },

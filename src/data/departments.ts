@@ -22,7 +22,7 @@ export const DEPARTMENTS_DATA: DepartmentInfo[] = [
     shortName: "Computer & IT",
     tagline: "Empowering computational logic, modern software architectures & AI competencies.",
     headOrCoordinator: "Ms. Karmjit Kaur (HOD, Computer Science & IT)",
-    facultyCount: 11,
+    facultyCount: 12,
     overview: "The Department of Computer Science & IT is the college's flagship technical wing, operating across 4 fully air-conditioned computer labs with 100+ networked desktop workstations, dedicated server racks, and high-speed fiber internet. We offer regular MRSPTU degree programs, specialized open university diplomas in Artificial Intelligence & Data Science, PGDCA, and vocational hardware/programming qualifications.",
     associatedLabs: [
       "Computer Laboratory 01 (General Computing & Programming)",
@@ -32,7 +32,7 @@ export const DEPARTMENTS_DATA: DepartmentInfo[] = [
     ],
     courseIds: ["bca", "msc_cs", "pgdca", "cmpa", "psou_bca", "psou_ai_ds", "psou_office_auto"],
     keyHighlights: [
-      "100+ Modern Desktop Workstations with Windows & Linux dual boot",
+      "100+ Modern Desktop Workstations",
       "Dedicated 100 Mbps high-speed optical fiber backbone",
       "Regular technical workshops on AI, Cloud, and Web frameworks",
       "Annual technical exhibition, coding contests, and digital literacy drives"
@@ -52,7 +52,7 @@ export const DEPARTMENTS_DATA: DepartmentInfo[] = [
     shortName: "Commerce",
     tagline: "Nurturing ethical financial leadership, corporate governance & entrepreneurial acumen.",
     headOrCoordinator: "Ms. Gurwinder Kaur (Lead Faculty)",
-    facultyCount: 4,
+    facultyCount: 3,
     overview: "The Department of Commerce prepares students for dynamic careers in corporate finance, banking, auditing, taxation law, and entrepreneurial ventures. Blending rigorous academic theory with computer-based accounting software (Tally ERP, GST portal filing, Excel financial modeling), our graduates consistently excel in professional credentials and regional enterprise roles.",
     associatedLabs: [
       "Business & Computerized Accounting Lab (Tally ERP & GST)",
@@ -80,8 +80,8 @@ export const DEPARTMENTS_DATA: DepartmentInfo[] = [
     shortName: "Humanities",
     tagline: "Critical inquiry, linguistic heritage, civil governance & cultural expression.",
     headOrCoordinator: "S. Yadwinder Singh (Principal / Advisor)",
-    facultyCount: 14,
-    overview: "The Department of Humanities is the intellectual bedrock of Universal College, housing 14 dedicated educators and athletic coaches. Offering courses in Punjabi Literature, English, Political Science, History, and Physical Education, the department provides an enriching bilingual learning environment tailored for rural Punjab youth preparing for public administration and civil services.",
+    facultyCount: 12,
+    overview: "The Department of Humanities is the intellectual bedrock of Universal College, housing 12 dedicated educators and athletic coaches. Offering courses in Punjabi Literature, English, Political Science, History, and Physical Education, the department provides an enriching bilingual learning environment tailored for rural Punjab youth preparing for public administration and civil services.",
     associatedLabs: [
       "Language & Articulation Commons",
       "Digital Reference Reading Room (DELNET enabled)",
@@ -109,7 +109,7 @@ export const DEPARTMENTS_DATA: DepartmentInfo[] = [
     shortName: "Nursing & Health",
     tagline: "Compassionate clinical competence, patient dignity & global healthcare standards.",
     headOrCoordinator: "Ms. Gurdeep Kaur (Clinical Coordinator)",
-    facultyCount: 7,
+    facultyCount: 6,
     overview: "Responding to global demand for certified healthcare practitioners, the Department of Nursing delivers recognized skill certificates and 2-year diplomas in Nursing Assistance, Nanny Care, and Elderly Geriatric Support. Students train in our on-campus clinical demonstration laboratory and undertake mandatory hospital internships with regional medical institutions.",
     associatedLabs: [
       "Nursing Clinical Simulation Lab (Hospital Ward Setup)",

@@ -98,7 +98,7 @@ export default function FacultyDirectoryClient() {
                 The Collegiate Register
               </h2>
               <p className="text-xs font-mono text-neutral-500 uppercase tracking-wider">
-                Session 2026–27 • 64 Appointed Scholars & Administrative Officers
+                Session 2026–27 • {FACULTY_MEMBERS.length} Appointed Scholars &amp; Administrative Officers
               </p>
             </div>
 
@@ -158,7 +158,7 @@ export default function FacultyDirectoryClient() {
             )}
             <div className="pr-3 pl-3 border-l border-black/10 hidden sm:flex items-center shrink-0">
               <span className="text-[11px] font-mono text-neutral-500 whitespace-nowrap">
-                <strong className="text-neutral-950 font-semibold">{filteredMembers.length}</strong> of 64 on roll
+                <strong className="text-neutral-950 font-semibold">{filteredMembers.length}</strong> of {FACULTY_MEMBERS.length} on roll
               </span>
             </div>
           </div>
@@ -289,7 +289,7 @@ export default function FacultyDirectoryClient() {
                           {member.name}
                         </h4>
                         {member.isLeadership && (
-                          <span className="inline-block w-2 h-2 rounded-full bg-amber-500" title="Apex Leadership" />
+                          <span className="inline-block w-2 h-2 rounded-full bg-amber-500" title="Board & Administration" />
                         )}
                         {member.isHOD && (
                           <span className="text-[9px] font-mono font-bold uppercase px-1.5 py-0.5 rounded bg-emerald-100 text-emerald-800">
@@ -474,7 +474,7 @@ export default function FacultyDirectoryClient() {
                   <option value={10}>10</option>
                   <option value={15}>15</option>
                   <option value={20}>20</option>
-                  <option value={64}>All (64)</option>
+                  <option value={FACULTY_MEMBERS.length}>All ({FACULTY_MEMBERS.length})</option>
                 </select>
               </div>
             </div>

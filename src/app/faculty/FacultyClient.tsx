@@ -43,7 +43,7 @@ export default function FacultyClient() {
 
       {/* Subpage Hero with Auto-Cycling Staff Photos & Visual Archive Drawer */}
       <SubpageHero
-        kicker="Pedagogical Excellence • 64-Person Roster • Outcome-Based Education"
+        kicker="Pedagogical Excellence • 55-Person Roster • Outcome-Based Education"
         title="Faculty & Staff Directory"
         subtitle="Distinguished educators, certified technical instructors, and dedicated administrative professionals shaping scholarly rigour across 8 degree, ITI, and open university wings."
         breadcrumbs={[
@@ -64,7 +64,7 @@ export default function FacultyClient() {
             <div className="flex items-center gap-2">
               <Users className="w-4 h-4 text-emerald-700" />
               <span className="text-xl sm:text-2xl font-bold font-serif text-neutral-900">
-                64 Members
+                55 Members
               </span>
             </div>
             <span className="text-neutral-400 text-[11px] block">

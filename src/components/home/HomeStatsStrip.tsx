@@ -15,7 +15,7 @@ const STATS = [
     sub: SHOW_ITI ? "Degree · ITI · Open · Skill" : (SHOW_NIOS ? "Degree · Open · Skill" : "Degree · Open Univ")
   },
   { number: "100%", label: "SC Scholarship", sub: "PMSS Fee Waiver", accent: true },
-  { number: "64+", label: "Faculty & Staff", sub: "Teaching & Administrative" },
+  { number: "55+", label: "Faculty & Staff", sub: "Teaching & Administrative" },
   { number: "16", label: "Campus Facilities", sub: "Labs · Library · Stadium" },
 ];
 
