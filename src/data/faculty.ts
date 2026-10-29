@@ -44,7 +44,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "administration",
     qualification: "Philanthropist & Community Leader",
     experience: "15+ Years",
-    image: "/assets/leadership/baljeet-singh.jpg",
+    image: "/assets/faculty/baljit-singh.webp",
     isLeadership: true,
   },
   {
@@ -56,6 +56,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "administration",
     qualification: "Patron & Trustee",
     experience: "12+ Years",
+    image: "/assets/faculty/veerinder-singh.webp",
     isLeadership: true,
   },
   {
@@ -67,7 +68,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "administration",
     qualification: "Ph.D., M.Phil, M.Sc",
     experience: "20+ Years",
-    image: "/assets/leadership/amrish-dhawan.png",
+    image: "/assets/faculty/amrish-dhawan.webp",
     phone: "+91-97791-46689",
     email: "universalpatran@gmail.com",
     isLeadership: true,
@@ -81,7 +82,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "administration",
     qualification: "M.Tech, B.Tech",
     experience: "14+ Years",
-    image: "/assets/leadership/yadwinder-singh.png",
+    image: "/assets/faculty/yadwinder-singh.webp",
     phone: "+91-98886-78516",
     email: "universalpatran@gmail.com",
     isLeadership: true,
@@ -95,6 +96,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "administration",
     qualification: "M.A., Commissioned NCC Officer",
     experience: "10+ Years",
+    image: "/assets/faculty/lt-suman.webp",
     isLeadership: true,
   },
 
@@ -108,6 +110,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "arts",
     qualification: "M.A., M.Ed",
     experience: "16 Years",
+    image: "/assets/faculty/amandeep-kaur.webp",
   },
   {
     srNo: 7,
@@ -118,6 +121,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "nursing",
     qualification: "B.Sc. in Operation Theatre Technology",
     experience: "14 Years",
+    image: "/assets/faculty/amar-nath.webp",
   },
   {
     srNo: 8,
@@ -128,6 +132,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "computer-science",
     qualification: "Postgraduate (MCA)",
     experience: "10 Years",
+    image: "/assets/faculty/amninder-kaur.webp",
   },
   {
     srNo: 9,
@@ -138,6 +143,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "commerce",
     qualification: "M.Com, B.Ed, UGC-NET",
     experience: "2 Years",
+    image: "/assets/faculty/anchal-rani.webp",
   },
   {
     srNo: 10,
@@ -148,6 +154,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "computer-science",
     qualification: "Postgraduate",
     experience: "3 Years",
+    image: "/assets/faculty/deepika.webp",
   },
   {
     srNo: 11,
@@ -158,6 +165,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "staff",
     qualification: "Postgraduate",
     experience: "1 Year",
+    image: "/assets/faculty/deepu-singh.webp",
   },
   {
     srNo: 12,
@@ -168,6 +176,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "nursing",
     qualification: "Diploma in Nursing",
     experience: "3 Years",
+    image: "/assets/faculty/dilpreet-kaur.webp",
   },
   {
     srNo: 13,
@@ -178,6 +187,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "arts",
     qualification: "Ph.D",
     experience: "20 Years",
+    image: "/assets/faculty/jaspal-kaur.webp",
   },
   {
     srNo: 14,
@@ -188,6 +198,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "nursing",
     qualification: "B.Sc. Nursing (Post Basic)",
     experience: "3 Years",
+    image: "/assets/faculty/gurdeep-kaur.webp",
   },
   {
     srNo: 15,
@@ -198,6 +209,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "staff",
     qualification: "B.Ed",
     experience: "1 Year",
+    image: "/assets/faculty/gurlal-singh.webp",
   },
   {
     srNo: 16,
@@ -208,6 +220,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "staff",
     qualification: "Graduate, Diploma in Software Engineering",
     experience: "1 Year",
+    image: "/assets/faculty/gurpreet-kaur.webp",
   },
   {
     srNo: 17,
@@ -218,6 +231,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "commerce",
     qualification: "Postgraduate",
     experience: "2 Years",
+    image: "/assets/faculty/gurwinder-kaur.webp",
   },
   {
     srNo: 18,
@@ -228,6 +242,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "staff",
     qualification: "B.A. (Bachelor of Arts)",
     experience: "8 Years",
+    image: "/assets/faculty/harjinder-kaur.webp",
   },
   {
     srNo: 19,
@@ -238,6 +253,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "computer-science",
     qualification: "B.A., PGDCA, M.Sc (IT), MCA",
     experience: "15 Years",
+    image: "/assets/faculty/harpreet-kaur.webp",
   },
   {
     srNo: 20,
@@ -248,6 +264,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "computer-science",
     qualification: "MBA",
     experience: "3 Months",
+    image: "/assets/faculty/harsimranjot-singh.webp",
   },
   {
     srNo: 21,
@@ -258,6 +275,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "staff",
     qualification: "Pursuing Graduation",
     experience: "2 Years",
+    image: "/assets/faculty/jashanpreet-kaur.webp",
   },
   {
     srNo: 22,
@@ -268,6 +286,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "staff",
     qualification: "Diploma in Electrical Engineering",
     experience: "8 Years",
+    image: "/assets/faculty/jatinder-singh.webp",
   },
   {
     srNo: 23,
@@ -278,6 +297,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "computer-science",
     qualification: "M.Sc (IT)",
     experience: "Fresher",
+    image: "/assets/faculty/kamaljit-kaur.webp",
   },
   {
     srNo: 24,
@@ -288,6 +308,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "computer-science",
     qualification: "Postgraduate",
     experience: "10 Years",
+    image: "/assets/faculty/karmjit-kaur.webp",
     isHOD: true,
   },
   {
@@ -299,6 +320,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "computer-science",
     qualification: "Postgraduate",
     experience: "3.5 Years",
+    image: "/assets/faculty/khushi.webp",
   },
   {
     srNo: 26,
@@ -309,6 +331,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "fashion-tech",
     qualification: "Postgraduate",
     experience: "Fresher",
+    image: "/assets/faculty/khushpreet-kaur.webp",
   },
   {
     srNo: 27,
@@ -319,6 +342,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "arts",
     qualification: "M.A., B.Ed, M.Ed (ongoing)",
     experience: "3 Years",
+    image: "/assets/faculty/komalpreet-kaur.webp",
   },
   {
     srNo: 28,
@@ -329,6 +353,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "computer-science",
     qualification: "M.Sc (Computer Science), M.Tech (IT)",
     experience: "12 Years",
+    image: "/assets/faculty/kuldeep.webp",
   },
   {
     srNo: 29,
@@ -339,6 +364,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "arts",
     qualification: "Postgraduate",
     experience: "8 Years",
+    image: "/assets/faculty/kuldeep-kumar.webp",
   },
   {
     srNo: 30,
@@ -349,6 +375,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "arts",
     qualification: "Postgraduate",
     experience: "4 Years",
+    image: "/assets/faculty/kush-kumar.webp",
   },
   {
     srNo: 31,
@@ -359,6 +386,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "computer-science",
     qualification: "Postgraduate",
     experience: "2 Years",
+    image: "/assets/faculty/litasha-rani.webp",
   },
   {
     srNo: 32,
@@ -369,6 +397,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "pro",
     qualification: "Graduation",
     experience: "3 Years",
+    image: "/assets/faculty/lovepreet-singh.webp",
   },
   {
     srNo: 33,
@@ -379,6 +408,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "commerce",
     qualification: "M.Com",
     experience: "5 Years",
+    image: "/assets/faculty/mamta-sharma.webp",
   },
   {
     srNo: 34,
@@ -389,6 +419,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "staff",
     qualification: "Postgraduate",
     experience: "Fresher",
+    image: "/assets/faculty/manisha-kaur.webp",
   },
   {
     srNo: 35,
@@ -399,6 +430,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "arts",
     qualification: "M.A. History",
     experience: "1 Year",
+    image: "/assets/faculty/manjeet-singh.webp",
   },
   {
     srNo: 36,
@@ -409,6 +441,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "staff",
     qualification: "B.A., Diploma in Stenography",
     experience: "3 Years",
+    image: "/assets/faculty/manpreet-kaur-stenographer.webp",
   },
   {
     srNo: 37,
@@ -419,6 +452,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "staff",
     qualification: "Graduate",
     experience: "Fresher",
+    image: "/assets/faculty/manpreet-kaur-counsellor.webp",
   },
   {
     srNo: 38,
@@ -429,6 +463,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "arts",
     qualification: "B.A., B.Ed, M.A.",
     experience: "2 Years",
+    image: "/assets/faculty/ravi-kumar.webp",
   },
   {
     srNo: 39,
@@ -439,6 +474,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "staff",
     qualification: "Graduate",
     experience: "3 Years",
+    image: "/assets/faculty/navjot-kaur.webp",
   },
   {
     srNo: 40,
@@ -449,6 +485,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "arts",
     qualification: "Postgraduate",
     experience: "3 Years",
+    image: "/assets/faculty/nikita-anand.webp",
   },
   {
     srNo: 41,
@@ -459,6 +496,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "staff",
     qualification: "Graduate in BCA",
     experience: "2 Years",
+    image: "/assets/faculty/nirmal-singh.webp",
   },
   {
     srNo: 42,
@@ -469,6 +507,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "staff",
     qualification: "Diploma in Computer Applications",
     experience: "7 Years",
+    image: "/assets/faculty/parminder-dhindsa.webp",
   },
   {
     srNo: 43,
@@ -479,6 +518,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "computer-science",
     qualification: "M.Sc (IT)",
     experience: "4 Years",
+    image: "/assets/faculty/parvinder-kaur.webp",
   },
   {
     srNo: 44,
@@ -489,6 +529,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "staff",
     qualification: "B.A. (Bachelor of Arts)",
     experience: "9 Years",
+    image: "/assets/faculty/pawan-kumar.webp",
   },
   {
     srNo: 45,
@@ -499,6 +540,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "arts",
     qualification: "M.P.Ed (Master of Physical Education)",
     experience: "15 Years",
+    image: "/assets/faculty/rajinder-singh.webp",
   },
   {
     srNo: 46,
@@ -509,6 +551,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "arts",
     qualification: "Postgraduate",
     experience: "10 Years",
+    image: "/assets/faculty/ramphal-singh.webp",
   },
   {
     srNo: 47,
@@ -519,6 +562,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "staff",
     qualification: "Graduate",
     experience: "6 Months",
+    image: "/assets/faculty/ritika-negi.webp",
   },
   {
     srNo: 48,
@@ -529,6 +573,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "nursing",
     qualification: "Postgraduate",
     experience: "2 Years",
+    image: "/assets/faculty/ritika-saini.webp",
   },
   {
     srNo: 49,
@@ -539,6 +584,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "staff",
     qualification: "Graduation, CITS (CSA)",
     experience: "1 Year",
+    image: "/assets/faculty/salma-rani.webp",
   },
   {
     srNo: 50,
@@ -549,6 +595,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "fashion-tech",
     qualification: "M.Sc (Fashion Technology)",
     experience: "Fresher",
+    image: "/assets/faculty/sana-parveen.webp",
   },
   {
     srNo: 51,
@@ -559,6 +606,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "computer-science",
     qualification: "Postgraduate",
     experience: "3 Years",
+    image: "/assets/faculty/sandeep-kaur.webp",
   },
   {
     srNo: 52,
@@ -569,6 +617,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "staff",
     qualification: "B.Com, PGDCA",
     experience: "4 Years",
+    image: "/assets/faculty/sapinder-singh.webp",
   },
   {
     srNo: 53,
@@ -579,6 +628,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "fashion-tech",
     qualification: "Graduate, CITS",
     experience: "1 Year",
+    image: "/assets/faculty/seema-rani.webp",
   },
   {
     srNo: 54,
@@ -589,6 +639,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "staff",
     qualification: "Postgraduate",
     experience: "6 Months",
+    image: "/assets/faculty/shaminder-kaur.webp",
   },
   {
     srNo: 55,
@@ -599,6 +650,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "computer-science",
     qualification: "Master of Computer Applications (MCA)",
     experience: "10 Years",
+    image: "/assets/faculty/simarjit-singh.webp",
   },
   {
     srNo: 56,
@@ -609,6 +661,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "nursing",
     qualification: "General Nursing & Midwifery (GNM), Post Basic B.Sc",
     experience: "1 Year",
+    image: "/assets/faculty/simranjeet-kaur.webp",
   },
   {
     srNo: 57,
@@ -619,6 +672,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "staff",
     qualification: "Graduation",
     experience: "2 Years",
+    image: "/assets/faculty/sonia-mehra.webp",
   },
   {
     srNo: 58,
@@ -629,6 +683,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "nursing",
     qualification: "General Nursing & Midwifery (GNM), Post Basic B.Sc",
     experience: "1 Year",
+    image: "/assets/faculty/sumanpreet-kaur.webp",
   },
   {
     srNo: 59,
@@ -639,6 +694,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "arts",
     qualification: "M.Sc Mathematics",
     experience: "10 Years",
+    image: "/assets/faculty/sunil-kumar-garg.webp",
   },
   {
     srNo: 60,
@@ -649,6 +705,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "nursing",
     qualification: "Graduate",
     experience: "2 Years",
+    image: "/assets/faculty/tanvir-kaur.webp",
   },
   {
     srNo: 61,
@@ -659,6 +716,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     category: "arts",
     qualification: "B.A.",
     experience: "6 Years",
+    image: "/assets/faculty/tony-singh.webp",
   },
 ];
 
