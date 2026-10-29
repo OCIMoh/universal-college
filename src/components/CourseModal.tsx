@@ -53,7 +53,9 @@ export default function CourseModal({ course, onClose }: CourseModalProps) {
       <div className="grid grid-cols-2 gap-4">
         <div className="p-4 rounded-xl bg-white/5 border border-white/10">
           <span className="text-xs uppercase tracking-wider text-white/50 block mb-1">
-            Seats / Intake
+            {activeCourse.category === "PSOU" || activeCourse.intake === "Open Enrollment"
+              ? "Enrollment Status"
+              : "Seats / Intake"}
           </span>
           <span className="text-base font-semibold text-emerald-400 font-mono">
             {activeCourse.intake || "Recognized Intake"}
