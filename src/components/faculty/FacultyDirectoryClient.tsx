@@ -303,18 +303,6 @@ export default function FacultyDirectoryClient() {
                     </div>
                   </div>
 
-                  {/* Specialization Domain */}
-                  {member.specialization && (
-                    <div className="pt-2 border-t border-black/5">
-                      <span className="text-[10px] font-mono uppercase text-neutral-400 block tracking-wider">
-                        Domain Specialization
-                      </span>
-                      <p className="text-xs text-neutral-800 font-medium line-clamp-2 mt-0.5">
-                        {member.specialization}
-                      </p>
-                    </div>
-                  )}
-
                   {/* Qualifications & Experience Badges */}
                   <div className="space-y-1.5 pt-1">
                     {member.qualification && (
@@ -364,7 +352,6 @@ export default function FacultyDirectoryClient() {
                     <th className="py-4 px-6">Official Name &amp; Title</th>
                     <th className="py-4 px-6">Department Wing</th>
                     <th className="py-4 px-6">Academic Qualifications</th>
-                    <th className="py-4 px-6">Subject / Area Specialization</th>
                     <th className="py-4 px-6">Experience</th>
                     <th className="py-4 px-6 text-right">Dossier</th>
                   </tr>
@@ -417,10 +404,6 @@ export default function FacultyDirectoryClient() {
 
                       <td className="py-4 px-6 text-neutral-700">
                         {member.qualification || "Documented in Institutional Dossier"}
-                      </td>
-
-                      <td className="py-4 px-6 text-neutral-900 font-medium">
-                        {member.specialization || "General Academic Support"}
                       </td>
 
                       <td className="py-4 px-6 text-neutral-600">
@@ -586,17 +569,6 @@ export default function FacultyDirectoryClient() {
 
               {/* Dossier Particulars Grid */}
               <div className="space-y-4 font-mono text-xs">
-                {activeMemberModal.specialization && (
-                  <div className="p-4 rounded-xl border border-black/10 bg-[#fbfbfa] space-y-1">
-                    <span className="text-neutral-400 text-[10px] uppercase block tracking-wider">
-                      Area of Academic / Professional Focus
-                    </span>
-                    <p className="text-neutral-900 font-bold text-sm">
-                      {activeMemberModal.specialization}
-                    </p>
-                  </div>
-                )}
-
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   <div className="p-3.5 rounded-xl border border-black/10 bg-[#fbfbfa] space-y-1">
                     <span className="text-neutral-400 text-[10px] uppercase block">
