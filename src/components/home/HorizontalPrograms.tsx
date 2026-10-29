@@ -236,7 +236,7 @@ export default function HorizontalPrograms({ onSelectCourse }: HorizontalProgram
           <div className="w-full md:w-1/2 max-w-xl">
             <div className="flex items-center gap-3 mb-3">
               <span className="text-[11px] uppercase tracking-widest font-semibold px-3 py-1 rounded-full bg-blue-100 text-blue-800 font-mono">
-                Pathway 01 • Regular University Degrees
+                • Regular University Degrees
               </span>
               <span className="text-xs text-gray-500 font-medium">Click to inspect</span>
             </div>
@@ -249,11 +249,14 @@ export default function HorizontalPrograms({ onSelectCourse }: HorizontalProgram
                 { id: "msc_cs", name: "M.Sc Computer Science", duration: "2 Years", tag: "Postgrad" },
                 { id: "ba_cs", name: "B.A Computer Science", duration: "3 Years", tag: "Punjabi/Eng" },
                 { id: "cmlt", name: "CMLT", duration: "1 Year", tag: "Clinical Lab" },
-                { id: "nursing_assistant", name: "Nursing Assistant", duration: "1 Year", tag: "Healthcare" },
+                { id: "nursing_assistant_cert", name: "Nursing Assistant", duration: "1 Year", tag: "Healthcare" },
               ].map((item) => (
                 <li key={item.id} className="border-b border-black/10 pb-2">
                   <button
-                    onClick={() => onSelectCourse(COURSE_DETAILS[item.id as keyof typeof COURSE_DETAILS])}
+                    onClick={() => {
+                      const course = COURSE_DETAILS[item.id as keyof typeof COURSE_DETAILS];
+                      if (course) onSelectCourse(course);
+                    }}
                     aria-label={`View details for ${item.name}`}
                     className="w-full group flex items-center justify-between cursor-pointer transition-all text-left focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:rounded-lg"
                   >
@@ -277,7 +280,7 @@ export default function HorizontalPrograms({ onSelectCourse }: HorizontalProgram
             <div className="w-full md:w-1/2 max-w-xl">
               <div className="flex items-center gap-3 mb-3">
                 <span className="text-[11px] uppercase tracking-widest font-semibold px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 font-mono">
-                  Pathway 02 • NCVT / PSBTE Certified
+                  • NCVT / PSBTE Certified
                 </span>
                 <span className="text-xs text-white/50 font-medium">Click for trade syllabus</span>
               </div>
@@ -294,7 +297,10 @@ export default function HorizontalPrograms({ onSelectCourse }: HorizontalProgram
                 ].map((trade) => (
                   <button
                     key={trade.id}
-                    onClick={() => onSelectCourse(COURSE_DETAILS[trade.id as keyof typeof COURSE_DETAILS])}
+                    onClick={() => {
+                      const course = COURSE_DETAILS[trade.id as keyof typeof COURSE_DETAILS];
+                      if (course) onSelectCourse(course);
+                    }}
                     aria-label={`View details for ${trade.name}`}
                     className="w-full text-left p-2.5 rounded-xl bg-white/[0.04] hover:bg-white/[0.12] border border-white/10 cursor-pointer flex items-center justify-between transition-all group focus:outline-none focus:ring-2 focus:ring-emerald-400"
                   >
@@ -337,7 +343,7 @@ export default function HorizontalPrograms({ onSelectCourse }: HorizontalProgram
               <span className="text-[11px] uppercase tracking-widest font-semibold px-3 py-1 rounded-full bg-amber-100 text-amber-800 font-mono">
                 {SHOW_NIOS
                   ? (SHOW_ITI ? "Pathways 03 & 04 • Skill & Flexible Learning" : "Pathway 02 • Open University & Skill Certifications")
-                  : "Pathway 02 • Open University State Charter"}
+                  : "• Open University State Charter"}
               </span>
               <span className="text-xs text-gray-500 font-medium">Tap for eligibility</span>
             </div>
@@ -362,7 +368,10 @@ export default function HorizontalPrograms({ onSelectCourse }: HorizontalProgram
               ].map((item) => (
                 <li key={item.id} className="border-b border-black/10 pb-2">
                   <button
-                    onClick={() => onSelectCourse(COURSE_DETAILS[item.id as keyof typeof COURSE_DETAILS])}
+                    onClick={() => {
+                      const course = COURSE_DETAILS[item.id as keyof typeof COURSE_DETAILS];
+                      if (course) onSelectCourse(course);
+                    }}
                     aria-label={`View details for ${item.name}`}
                     className="w-full group flex items-center justify-between cursor-pointer transition-all text-left focus:outline-none focus:ring-2 focus:ring-amber-500 focus:rounded-lg"
                   >
