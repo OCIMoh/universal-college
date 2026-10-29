@@ -41,17 +41,17 @@ export default function LeadershipSection({ onSelectLeader }: LeadershipSectionP
                 <div className="flex items-center justify-between gap-3 mb-6">
                   <div className="flex items-center gap-3">
                     {leader.image ? (
-                      <div className="relative w-12 h-12 rounded-2xl overflow-hidden border border-black/10 shadow-sm flex-shrink-0 group-hover:scale-105 transition-transform duration-300">
+                      <div className="relative w-14 h-14 md:w-16 md:h-16 rounded-2xl overflow-hidden border border-black/10 shadow-sm flex-shrink-0 group-hover:scale-105 transition-transform duration-300">
                         <Image
                           src={leader.image}
                           alt={leader.name}
                           fill
-                          sizes="48px"
+                          sizes="(max-width: 768px) 56px, 64px"
                           className="object-cover object-top"
                         />
                       </div>
                     ) : (
-                      <div className="w-12 h-12 rounded-2xl bg-emerald-900/10 text-emerald-900 font-mono font-bold text-sm flex items-center justify-center border border-emerald-900/15 flex-shrink-0">
+                      <div className="w-14 h-14 md:w-16 md:h-16 rounded-2xl bg-emerald-900/10 text-emerald-900 font-mono font-bold text-base flex items-center justify-center border border-emerald-900/15 flex-shrink-0">
                         {leader.name.split(" ").map((n) => n[0]).slice(0, 2).join("")}
                       </div>
                     )}

@@ -15,7 +15,7 @@ export const LEADERSHIP_PROFILES: LeaderProfile[] = [
     name: "S. Baljeet Singh",
     role: "Chairman",
     designation: "Chairman, Universal College, Patran",
-    image: "/assets/leadership/baljeet-singh.jpg",
+    image: "/assets/leadership/baljit-singh.webp",
     quote: "A college is not only a place where careers are built; it is a place where the future of society is shaped.",
     shortBio: "Founder and Apex Trustee guiding institutional vision, value-based education, and rural empowerment.",
     fullMessage: [
@@ -31,6 +31,7 @@ export const LEADERSHIP_PROFILES: LeaderProfile[] = [
     name: "S. Veerinder Singh Dhaliwal",
     role: "Vice-Chairman",
     designation: "Vice-Chairman, Universal College, Patran",
+    image: "/assets/leadership/veerinder-singh.webp",
     quote: "When young minds are empowered with knowledge and values, they become the strongest force for positive change.",
     shortBio: "Leading strategic academic planning, multi-stream expansions, and community-integrated learning.",
     fullMessage: [
@@ -46,7 +47,7 @@ export const LEADERSHIP_PROFILES: LeaderProfile[] = [
     name: "Dr. Amrish Dhawan",
     role: "Director",
     designation: "Director, Universal College, Patran",
-    image: "/assets/leadership/amrish-dhawan.png",
+    image: "/assets/leadership/amrish-dhawan.webp",
     quote: "Education finds its true purpose when knowledge is transformed into skills, skills into opportunities, and opportunities into social progress.",
     shortBio: "Spearheading academic excellence, research initiatives, industrial linkages, and technological modernization.",
     fullMessage: [
@@ -62,7 +63,7 @@ export const LEADERSHIP_PROFILES: LeaderProfile[] = [
     name: "S. Yadwinder Singh",
     role: "Principal",
     designation: "Principal, Universal College, Patran",
-    image: "/assets/leadership/yadwinder-singh.png",
+    image: "/assets/leadership/yadwinder-singh.webp",
     quote: "Our greatest achievement is not simply seeing students graduate; it is seeing them leave as confident, capable and responsible human beings.",
     shortBio: "Overseeing day-to-day academic administration, faculty mentorship, discipline, and student welfare.",
     fullMessage: [
@@ -77,6 +78,7 @@ export const LEADERSHIP_PROFILES: LeaderProfile[] = [
     name: "Lt. Suman",
     role: "Vice-Principal",
     designation: "Vice-Principal, Universal College, Patran",
+    image: "/assets/leadership/lt-suman.webp",
     quote: "Discipline gives us direction, knowledge gives us strength, and determination turns dreams into achievements.",
     shortBio: "Guiding cadet leadership, NCC activities, sports excellence, and character-building initiatives.",
     fullMessage: [
