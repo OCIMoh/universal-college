@@ -365,7 +365,7 @@ export default function FacultyDirectoryClient() {
                     <th className="py-4 px-6">Department Wing</th>
                     <th className="py-4 px-6">Academic Qualifications</th>
                     <th className="py-4 px-6">Subject / Area Specialization</th>
-                    <th className="py-4 px-6">Tenure</th>
+                    <th className="py-4 px-6">Experience</th>
                     <th className="py-4 px-6 text-right">Dossier</th>
                   </tr>
                 </thead>
@@ -609,7 +609,7 @@ export default function FacultyDirectoryClient() {
 
                   <div className="p-3.5 rounded-xl border border-black/10 bg-[#fbfbfa] space-y-1">
                     <span className="text-neutral-400 text-[10px] uppercase block">
-                      Academic Standing
+                      Experience
                     </span>
                     <span className="text-neutral-800 font-semibold block text-xs">
                       {activeMemberModal.experience || "Regular Service Faculty"}
