@@ -25,13 +25,6 @@ export interface InfrastructurePriority {
 
 export const INFRASTRUCTURE_PHILOSOPHY: InfrastructurePriority[] = [
   {
-    title: "Expand",
-    action: "Create additional spaces as the institution grows",
-    description: "Systematically developing additional academic blocks, specialized practical workshops, and student support facilities to support expanding enrolments across Patran and surrounding rural regions.",
-    metricLabel: "Campus Expansion Scope",
-    metric: "10+ Acres",
-  },
-  {
     title: "Upgrade",
     action: "Improve existing facilities and learning environments",
     description: "Continuously improving existing practical workshops, laboratories, and physical spaces with modern instrumentation, ergonomic furniture, and high-performance equipment.",

@@ -37,7 +37,7 @@ export default function CampusClient() {
       {/* 1. Spatial Scale & Operational Macro Metrics Bar */}
       <CampusMacroMetrics />
 
-      {/* 2. Five Infrastructure Priorities (The Infrastructure Development Manifesto) */}
+      {/* 2. Institutional Infrastructure Priorities (The Infrastructure Development Manifesto) */}
       <InfrastructureManifesto />
 
       {/* 3. The Four Architectural Quarters: 19 Verified Facility Spreads */}

@@ -7,22 +7,17 @@ interface ArchitecturalSpec {
   title: string;
   description: string;
   featureList: string[];
+  wide?: boolean;
 }
 
-const ARCHITECTURAL_SPECS: ArchitecturalSpec[] = [
-  {
-    metric: "19",
-    code: "SPEC // 01",
-    title: "Dedicated Pavilions & Labs",
-    description: "Specialized pedagogical infrastructure spanning advanced computing, clinical nursing, fashion styling & engineering workshops.",
-    featureList: ["Computer Laboratories", "Medical Anatomy Unit", "CAD Garment Studios"],
-  },
+const SECONDARY_SPECS: ArchitecturalSpec[] = [
   {
     metric: "4",
     code: "SPEC // 02",
     title: "Zoned Architectural Quarters",
     description: "Four distinct functional precincts organized around pedestrian cloisters to segregate focused study from vibrant campus life.",
     featureList: ["Academic Quad", "Technical Commons", "Athletic Grounds", "Administrative Hub"],
+    wide: true,
   },
   {
     metric: "120+",
@@ -62,14 +57,15 @@ export default function CampusMacroMetrics() {
           </p>
         </div>
 
-        {/* Asymmetrical Composition: Primary Estate Anchor + 4 Quadrant Spec Matrix */}
+        {/* Asymmetrical Composition: Primary 19 Pavilions Anchor + 3 Quadrant Spec Matrix */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
-          {/* Spatial Anchor Card: 10+ Acres Master Perimeter (5 cols) */}
+          {/* Spatial Anchor Card: 19 Dedicated Pavilions & Labs (Black & Major) */}
           <div className="lg:col-span-5 rounded-3xl p-8 bg-neutral-900 text-white flex flex-col justify-between relative overflow-hidden shadow-xl border border-neutral-800">
             {/* Subtle architectural coordinates badge */}
             <div className="flex items-center justify-between border-b border-white/10 pb-4 mb-6">
-              <span className="text-[10px] font-mono tracking-widest uppercase text-emerald-400 font-semibold">
-                ESTATE ANCHOR // PATRAN
+              <span className="text-[10px] font-mono tracking-widest uppercase text-emerald-400 font-semibold flex items-center gap-1.5">
+                <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
+                SPEC // 01 • PRIMARY ANCHOR
               </span>
               <span className="text-[10px] font-mono text-white/40">
                 30.0167° N, 76.0667° E
@@ -80,33 +76,41 @@ export default function CampusMacroMetrics() {
               <div>
                 <div className="flex items-baseline gap-2">
                   <span className="text-6xl sm:text-7xl font-serif font-bold tracking-tight text-white">
-                    10+
+                    19
                   </span>
                   <span className="text-2xl sm:text-3xl font-mono text-emerald-400 font-semibold uppercase tracking-wider">
-                    Acres
+                    Pavilions
                   </span>
                 </div>
                 <h3 className="text-xl font-serif font-normal text-white/95 mt-2">
-                  Consolidated Institutional Perimeter
+                  Dedicated Pedagogical Pavilions & Labs
                 </h3>
                 <p className="text-xs font-mono text-white/50 uppercase tracking-widest mt-1">
-                  Maintained Campus Grounds • Dashmesh Charitable Trust
+                  Verified Academic Infrastructure • Dashmesh Charitable Trust
                 </p>
               </div>
 
               <p className="text-xs text-white/70 font-light leading-relaxed">
-                A unified campus environment purposefully constructed along the Patran arterial corridor, integrating green lawns, outdoor sports stadiums, botanical gardens, and purpose-built academic blocks.
+                Specialized pedagogical infrastructure spanning advanced computing laboratories, clinical diagnostic units, fashion styling studios, cosmetology spaces, and industrial technical workshops.
               </p>
 
               {/* Spatial Highlights */}
               <div className="pt-4 border-t border-white/10 grid grid-cols-2 gap-3 text-[11px] font-mono">
                 <div className="p-3 rounded-xl bg-white/[0.04] border border-white/5">
-                  <span className="text-emerald-400 block font-bold text-sm">100%</span>
-                  <span className="text-white/60 text-[10px] uppercase">Owned Trust Land</span>
+                  <span className="text-emerald-400 block font-bold text-sm">4 Labs</span>
+                  <span className="text-white/60 text-[10px] uppercase">Computing & IT</span>
                 </div>
                 <div className="p-3 rounded-xl bg-white/[0.04] border border-white/5">
-                  <span className="text-emerald-400 block font-bold text-sm">24/7</span>
-                  <span className="text-white/60 text-[10px] uppercase">Gated Security & CCTV</span>
+                  <span className="text-emerald-400 block font-bold text-sm">Diagnostic</span>
+                  <span className="text-white/60 text-[10px] uppercase">Medical Anatomy</span>
+                </div>
+                <div className="p-3 rounded-xl bg-white/[0.04] border border-white/5">
+                  <span className="text-emerald-400 block font-bold text-sm">Vocational</span>
+                  <span className="text-white/60 text-[10px] uppercase">Technical Trades</span>
+                </div>
+                <div className="p-3 rounded-xl bg-white/[0.04] border border-white/5">
+                  <span className="text-emerald-400 block font-bold text-sm">Creative</span>
+                  <span className="text-white/60 text-[10px] uppercase">Fashion & Styling</span>
                 </div>
               </div>
             </div>
@@ -117,12 +121,14 @@ export default function CampusMacroMetrics() {
             </div>
           </div>
 
-          {/* 4 Architectural Spec Panels (7 cols - 2x2 grid) */}
+          {/* 3 Architectural Spec Panels (7 cols - 1 wide + 2 grid) */}
           <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-5">
-            {ARCHITECTURAL_SPECS.map((spec) => (
+            {SECONDARY_SPECS.map((spec) => (
               <div
                 key={spec.code}
-                className="p-7 rounded-3xl bg-white border border-black/10 hover:border-emerald-700/50 hover:shadow-lg transition-all duration-300 flex flex-col justify-between group"
+                className={`${
+                  spec.wide ? "sm:col-span-2" : ""
+                } p-7 rounded-3xl bg-white border border-black/10 hover:border-emerald-700/50 hover:shadow-lg transition-all duration-300 flex flex-col justify-between group`}
               >
                 <div className="space-y-4">
                   <div className="flex items-center justify-between">
