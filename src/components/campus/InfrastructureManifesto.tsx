@@ -3,8 +3,23 @@
 import { useState } from "react";
 import { INFRASTRUCTURE_PHILOSOPHY, OFFICIAL_CAMPUS_PROMISE } from "@/data/facilities";
 
+const NUMBER_WORDS: Record<number, string> = {
+  1: "One",
+  2: "Two",
+  3: "Three",
+  4: "Four",
+  5: "Five",
+  6: "Six",
+  7: "Seven",
+  8: "Eight",
+  9: "Nine",
+  10: "Ten",
+};
+
 export default function InfrastructureManifesto() {
   const [activeIdx, setActiveIdx] = useState(0);
+  const countWord = NUMBER_WORDS[INFRASTRUCTURE_PHILOSOPHY.length] || `${INFRASTRUCTURE_PHILOSOPHY.length}`;
+  const currentPillar = INFRASTRUCTURE_PHILOSOPHY[activeIdx] || INFRASTRUCTURE_PHILOSOPHY[0];
 
   return (
     <section className="relative w-full bg-[#0a0a0c] text-white py-20 md:py-28 px-6 md:px-12 border-b border-white/10 overflow-hidden">
@@ -22,15 +37,15 @@ export default function InfrastructureManifesto() {
               <span>Official Institutional Priorities</span>
             </div>
             <h2 className="text-3xl md:text-5xl font-serif font-normal tracking-tight text-white leading-tight">
-              Five Infrastructure Priorities
+              {countWord} Infrastructure Priorities
             </h2>
           </div>
           <p className="text-sm md:text-base text-white/60 font-sans max-w-md leading-relaxed">
-            As academic programmes expand and student needs evolve, campus development remains an ongoing commitment guided by five institutional priorities.
+            As academic programmes expand and student needs evolve, campus development remains an ongoing commitment guided by {countWord.toLowerCase()} institutional priorities.
           </p>
         </div>
 
-        {/* 5 Priorities Grid / Interactive Tabs */}
+        {/* Priorities Grid / Interactive Tabs */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-16">
           {/* Left Column: Selector List */}
           <div className="lg:col-span-5 flex flex-col space-y-2">
@@ -87,16 +102,16 @@ export default function InfrastructureManifesto() {
               </div>
 
               <h3 className="text-2xl md:text-4xl font-serif text-white font-normal mb-2">
-                {INFRASTRUCTURE_PHILOSOPHY[activeIdx].title}
+                {currentPillar.title}
               </h3>
               <p className="font-mono text-sm text-emerald-400/90 mb-6">
-                &ldquo;{INFRASTRUCTURE_PHILOSOPHY[activeIdx].action}&rdquo;
+                &ldquo;{currentPillar.action}&rdquo;
               </p>
 
               <div className="w-16 h-0.5 bg-emerald-500/60 my-4" />
 
               <p className="text-base md:text-lg text-white/80 font-sans leading-relaxed max-w-xl">
-                {INFRASTRUCTURE_PHILOSOPHY[activeIdx].description}
+                {currentPillar.description}
               </p>
             </div>
 
@@ -107,12 +122,12 @@ export default function InfrastructureManifesto() {
                   Target Parameter
                 </span>
                 <span className="font-serif text-3xl md:text-4xl text-emerald-400">
-                  {INFRASTRUCTURE_PHILOSOPHY[activeIdx].metric}
+                  {currentPillar.metric}
                 </span>
               </div>
               <div className="sm:text-right">
                 <span className="text-xs font-mono text-white/50 block">
-                  {INFRASTRUCTURE_PHILOSOPHY[activeIdx].metricLabel}
+                  {currentPillar.metricLabel}
                 </span>
                 <span className="text-[11px] font-mono text-white/30 block mt-0.5">
                   Universal College Standard
