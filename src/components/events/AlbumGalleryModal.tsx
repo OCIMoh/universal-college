@@ -13,6 +13,7 @@ export default function AlbumGalleryModal({ album, onClose }: AlbumGalleryModalP
   const [activeIdx, setActiveIdx] = useState(0);
   const thumbnailStripRef = useRef<HTMLDivElement>(null);
   const touchStartX = useRef<number | null>(null);
+  const isSwiping = useRef(false);
 
   // Reset to first photo whenever album changes
   useEffect(() => {
@@ -34,16 +35,27 @@ export default function AlbumGalleryModal({ album, onClose }: AlbumGalleryModalP
   // Touch swipe support for mobile
   const handleTouchStart = (e: React.TouchEvent) => {
     touchStartX.current = e.touches[0].clientX;
+    isSwiping.current = false;
   };
 
   const handleTouchEnd = (e: React.TouchEvent) => {
     if (touchStartX.current === null) return;
     const deltaX = e.changedTouches[0].clientX - touchStartX.current;
     if (Math.abs(deltaX) > 40) {
+      isSwiping.current = true;
       if (deltaX < 0) handleNext();
       else handlePrev();
     }
     touchStartX.current = null;
+  };
+
+  // Click on surrounding dark backdrop to exit modal
+  const handleBackdropClick = () => {
+    if (isSwiping.current) {
+      isSwiping.current = false;
+      return;
+    }
+    onClose();
   };
 
   // Keyboard navigation (Arrow keys + Esc)
@@ -132,17 +144,20 @@ export default function AlbumGalleryModal({ album, onClose }: AlbumGalleryModalP
         </div>
       </div>
 
-      {/* Main Image Stage with Next/Prev Arrows & Touch Swipe */}
+      {/* Main Image Stage with Next/Prev Arrows & Touch Swipe (clicking surrounding backdrop closes modal) */}
       <div
         className="relative flex-1 w-full flex items-center justify-center px-4 md:px-16 py-4 overflow-hidden touch-pan-y"
-        onClick={(e) => e.stopPropagation()}
+        onClick={handleBackdropClick}
         onTouchStart={handleTouchStart}
         onTouchEnd={handleTouchEnd}
       >
         {/* Previous Button */}
         {total > 1 && (
           <button
-            onClick={handlePrev}
+            onClick={(e) => {
+              e.stopPropagation();
+              handlePrev();
+            }}
             className="absolute left-4 md:left-6 z-20 w-12 h-12 rounded-full bg-black/60 hover:bg-black/90 border border-white/15 text-white flex items-center justify-center text-xl transition-all hover:scale-110 backdrop-blur-md"
             title="Previous Photo (←)"
           >
@@ -150,17 +165,18 @@ export default function AlbumGalleryModal({ album, onClose }: AlbumGalleryModalP
           </button>
         )}
 
-        {/* Current Image */}
-        <div className={`relative w-full h-full flex items-center justify-center ${total > 1 ? "max-h-[70vh]" : "max-h-[82vh]"}`}>
-          <Image
-            src={currentPhoto}
-            alt={`${album.title} photo ${activeIdx + 1}`}
-            fill
-            sizes="90vw"
-            className="object-contain"
-            priority
-          />
-        </div>
+        {/* Current Image (exact visual bounds: clicks on the photo stay open, clicks surrounding exit) */}
+        <Image
+          src={currentPhoto}
+          alt={`${album.title} photo ${activeIdx + 1}`}
+          width={1600}
+          height={1200}
+          priority
+          onClick={(e) => e.stopPropagation()}
+          className={`w-auto h-auto object-contain select-none shadow-2xl rounded-xl transition-all duration-300 pointer-events-auto ${
+            total > 1 ? "max-h-[70vh] max-w-[85vw]" : "max-h-[80vh] max-w-[90vw]"
+          }`}
+        />
 
         {/* Next Image Background Preloader (ensures zero stutter on next click) */}
         {total > 1 && (
@@ -178,7 +194,10 @@ export default function AlbumGalleryModal({ album, onClose }: AlbumGalleryModalP
         {/* Next Button */}
         {total > 1 && (
           <button
-            onClick={handleNext}
+            onClick={(e) => {
+              e.stopPropagation();
+              handleNext();
+            }}
             className="absolute right-4 md:right-6 z-20 w-12 h-12 rounded-full bg-black/60 hover:bg-black/90 border border-white/15 text-white flex items-center justify-center text-xl transition-all hover:scale-110 backdrop-blur-md"
             title="Next Photo (→)"
           >

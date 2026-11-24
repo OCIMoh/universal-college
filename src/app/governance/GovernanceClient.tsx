@@ -30,11 +30,11 @@ export default function GovernanceClient() {
       {/* Subpage Hero with Authentic Campus Architecture Corridor */}
       <SubpageHero
         kicker="Statutory Framework • Apex Administration • Quality Assurance"
-        title="Governance, IQAC & Disclosures"
+        title="IQAC & Disclosures"
         subtitle="Decentralized collegiate leadership, 9 statutory oversight cells, zero-tolerance campus safety, and transparent public disclosures under Dashmesh Charitable Trust."
         breadcrumbs={[
           { label: "Home", href: "/" },
-          { label: "Governance & IQAC" },
+          { label: "IQAC" },
         ]}
         backgroundImage="/assets/campus/corridor.jpg"
         imageLocationTag="Central Academic Corridor & Administrative Wing • Universal College Patran"
