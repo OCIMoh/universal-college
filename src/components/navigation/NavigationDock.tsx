@@ -25,6 +25,7 @@ const ACADEMIC_PORTALS: NavItem[] = [
 
 const COMMUNITY_PORTALS: NavItem[] = [
   { title: "Campus", subtitle: "19 Specialized Labs", href: "/campus" },
+  { title: "Events & Life", subtitle: "Cultural, Sports & Workshops", href: "/events" },
   { title: "Governance", subtitle: "Governing Body & Cells", href: "/governance" },
   { title: "Faculty", subtitle: "55 Academic Staff", href: "/faculty" },
   { title: "Contact Us", subtitle: "Helplines & Coordinates", href: "/contact" },

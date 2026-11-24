@@ -281,6 +281,19 @@ export default function CampusTourOverlay({
             triggerExit();
           }
         } else {
+          // TODO (Tour Playback Edge-Case):
+          // If a user scrolls forward vigorously right as the video reaches the end, HTML5 browsers
+          // natively seek back to currentTime = 0 when video.play() is invoked on an ended/final-frame video.
+          // This can cause the tour to play through a 2nd time before triggerExit() catches it.
+          //
+          // ROBUST SOLUTION (Implement if client/QA reports double playback on fast manual scrolling):
+          // 1. Guard against exit state: if (isExitingRef.current) return;
+          // 2. Pre-check completion BEFORE invoking video.play():
+          //    if (video.ended || video.currentTime >= video.duration - 0.3) {
+          //      triggerExit();
+          //      return;
+          //    }
+          // 3. Only invoke video.play() when currentTime < video.duration - 0.3 and !isExitingRef.current.
           // Scroll-driven native 60fps video playback (4x speed boost)
           if (scrollMomentumRef.current > 0.02) {
             if (video.paused) {

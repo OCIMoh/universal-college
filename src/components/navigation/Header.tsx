@@ -82,6 +82,7 @@ export default function Header({ onOpenTour, onOpenMenu, isTourOpen = false }: H
     { label: "Academics", href: "/academics" },
     { label: "Admissions", href: "/admissions" },
     { label: "Campus", href: "/campus" },
+    { label: "Events", href: "/events" },
     { label: "Faculty", href: "/faculty" },
     { label: "About", href: "/about" },
   ];
