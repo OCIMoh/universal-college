@@ -12,6 +12,7 @@ interface AlbumGalleryModalProps {
 export default function AlbumGalleryModal({ album, onClose }: AlbumGalleryModalProps) {
   const [activeIdx, setActiveIdx] = useState(0);
   const thumbnailStripRef = useRef<HTMLDivElement>(null);
+  const touchStartX = useRef<number | null>(null);
 
   // Reset to first photo whenever album changes
   useEffect(() => {
@@ -29,6 +30,21 @@ export default function AlbumGalleryModal({ album, onClose }: AlbumGalleryModalP
     if (!total) return;
     setActiveIdx((prev) => (prev + 1) % total);
   }, [total]);
+
+  // Touch swipe support for mobile
+  const handleTouchStart = (e: React.TouchEvent) => {
+    touchStartX.current = e.touches[0].clientX;
+  };
+
+  const handleTouchEnd = (e: React.TouchEvent) => {
+    if (touchStartX.current === null) return;
+    const deltaX = e.changedTouches[0].clientX - touchStartX.current;
+    if (Math.abs(deltaX) > 40) {
+      if (deltaX < 0) handleNext();
+      else handlePrev();
+    }
+    touchStartX.current = null;
+  };
 
   // Keyboard navigation (Arrow keys + Esc)
   useEffect(() => {
@@ -116,10 +132,12 @@ export default function AlbumGalleryModal({ album, onClose }: AlbumGalleryModalP
         </div>
       </div>
 
-      {/* Main Image Stage with Next/Prev Arrows */}
+      {/* Main Image Stage with Next/Prev Arrows & Touch Swipe */}
       <div
-        className="relative flex-1 w-full flex items-center justify-center px-4 md:px-16 py-4 overflow-hidden"
+        className="relative flex-1 w-full flex items-center justify-center px-4 md:px-16 py-4 overflow-hidden touch-pan-y"
         onClick={(e) => e.stopPropagation()}
+        onTouchStart={handleTouchStart}
+        onTouchEnd={handleTouchEnd}
       >
         {/* Previous Button */}
         {total > 1 && (
@@ -144,6 +162,19 @@ export default function AlbumGalleryModal({ album, onClose }: AlbumGalleryModalP
           />
         </div>
 
+        {/* Next Image Background Preloader (ensures zero stutter on next click) */}
+        {total > 1 && (
+          <div className="hidden" aria-hidden="true">
+            <Image
+              src={album.photos[(activeIdx + 1) % total]}
+              alt="Preload"
+              width={10}
+              height={10}
+              priority
+            />
+          </div>
+        )}
+
         {/* Next Button */}
         {total > 1 && (
           <button
@@ -156,7 +187,7 @@ export default function AlbumGalleryModal({ album, onClose }: AlbumGalleryModalP
         )}
       </div>
 
-      {/* Bottom Thumbnail Strip (Rendered only when multiple photos exist) */}
+      {/* Bottom Thumbnail Strip (Rendered only when multiple photos exist, thumbnails lazy loaded) */}
       {total > 1 && (
         <div
           className="w-full px-6 py-3 border-t border-white/10 bg-black/70 backdrop-blur-md z-10"
@@ -181,6 +212,7 @@ export default function AlbumGalleryModal({ album, onClose }: AlbumGalleryModalP
                   alt={`Thumb ${idx + 1}`}
                   fill
                   sizes="64px"
+                  loading="lazy"
                   className="object-cover"
                 />
               </button>

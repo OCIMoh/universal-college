@@ -102,9 +102,9 @@ export default function Footer({ onSelectGovernance, onNavigateToTour }: FooterP
                 </Link>
               </li>
               <li>
-                <Link href="/campus" className="hover:text-emerald-300 transition-colors flex items-center gap-1.5">
+                <Link href="/events" className="hover:text-emerald-300 transition-colors flex items-center gap-1.5">
                   <span className="text-emerald-500 text-xs">›</span>
-                  <span>Campus Facilities, Labs & Sports</span>
+                  <span>Events, Festivals & Student Life</span>
                 </Link>
               </li>
               <li>

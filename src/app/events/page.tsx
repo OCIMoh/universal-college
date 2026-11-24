@@ -10,6 +10,14 @@ export const metadata: Metadata = {
     title: "Campus Events & Student Life | Universal College Patran",
     description:
       "Vibrant campus life, academic workshops, cultural celebrations, and athletic tournaments in Patran, Punjab.",
+    images: [
+      {
+        url: "/assets/campus/people-courtyard.webp",
+        width: 1200,
+        height: 630,
+        alt: "Campus Events & Student Life at Universal College Patran",
+      },
+    ],
   },
 };
 
