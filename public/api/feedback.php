@@ -1,12 +1,23 @@
 <?php
-/**
- * Universal College Patran — Curriculum Feedback Mailer
- * Native PHP Endpoint for Hostinger Apache/LiteSpeed Hosting
- * 
- * Target Destination: the email we select
- */
 
-header("Access-Control-Allow-Origin: *");
+
+$PRODUCTION_EMAIL = "universalpatran@gmail.com";
+
+$to = $PRODUCTION_EMAIL;
+
+$allowedOrigins = [
+    "https://universalcollegepatran.in",
+    "https://www.universalcollegepatran.in",
+];
+
+$origin = $_SERVER['HTTP_ORIGIN'] ?? '';
+if (in_array($origin, $allowedOrigins, true)) {
+    header("Access-Control-Allow-Origin: $origin");
+} else {
+    // Default safe fallback for same-origin browser requests
+    header("Access-Control-Allow-Origin: https://universalcollegepatran.in");
+}
+
 header("Access-Control-Allow-Methods: POST, OPTIONS");
 header("Access-Control-Allow-Headers: Content-Type, Accept");
 header("Content-Type: application/json; charset=UTF-8");
@@ -61,15 +72,6 @@ $department      = htmlspecialchars($data['department'] ?? 'N/A');
 $semester        = htmlspecialchars($data['semester'] ?? 'N/A');
 $ratings         = $data['ratings'] ?? [];
 
-// =========================================================================
-// DESTINATION EMAIL CONFIGURATION
-// =========================================================================
-// While testing, all feedback submissions will be sent to this TEST email.
-// When ready for live production, change this to "universalpatran@gmail.com".
-$TEST_EMAIL = "arindamonclickinnovation@gmail.com"; // <-- Test email recipient
-$PRODUCTION_EMAIL = "universalpatran@gmail.com";
-
-$to = $TEST_EMAIL;
 $subject = "Curriculum Feedback ($personaLabel): $name - Universal College";
 
 // Build HTML email message
@@ -171,7 +173,7 @@ $htmlContent .= "
 $headers  = "MIME-Version: 1.0\r\n";
 $headers .= "Content-Type: text/html; charset=UTF-8\r\n";
 $headers .= "From: Universal College IQAC <no-reply@universalcollegepatran.in>\r\n";
-$headers .= "Reply-To: $to\r\n";
+$headers .= "Reply-To: universalpatran@gmail.com\r\n";
 $headers .= "X-Mailer: PHP/" . phpversion();
 
 // Send email
