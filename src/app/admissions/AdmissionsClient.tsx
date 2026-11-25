@@ -12,7 +12,7 @@ import AdmissionFlowchart from "@/components/admissions/AdmissionFlowchart";
 import DocumentChecklistWidget from "@/components/admissions/DocumentChecklistWidget";
 import ScholarshipsDetailedSection from "@/components/admissions/ScholarshipsDetailedSection";
 import AdmissionEnquiryForm from "@/components/admissions/AdmissionEnquiryForm";
-import Performal from "@/components/admissions/Performal";
+import Performa from "@/components/admissions/Performa";
 import type { GovernanceSection } from "@/data/governance";
 
 export default function AdmissionsClient() {
@@ -55,8 +55,8 @@ export default function AdmissionsClient() {
       {/* 5. Online Admission Enquiry Form & Prospectus Download Center */}
       <AdmissionEnquiryForm />
 
-      {/* 6. Performal Section */}
-      <Performal />
+      {/* 6. Performa Section */}
+      <Performa />
 
       {/* 7. Admission CTA Banner */}
       <AdmissionCtaBanner />

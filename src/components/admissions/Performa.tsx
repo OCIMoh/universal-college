@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { getFeedbackService, FeedbackSubmission } from "@/lib/feedbackService";
 
 type PersonaKey = "students" | "alumni" | "teachers" | "employers";
 type RatingValue = "Excellent" | "Good" | "Average" | "Poor";
@@ -82,9 +83,11 @@ const PERSONAS: PersonaMeta[] = [
   },
 ];
 
-export default function Performal() {
+export default function Performa() {
   const [activePersona, setActivePersona] = useState<PersonaKey>("students");
   const [ratings, setRatings] = useState<Record<string, RatingValue>>({});
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState<string | null>(null);
   const [isSubmitted, setIsSubmitted] = useState(false);
 
   // Form input fields
@@ -110,13 +113,50 @@ export default function Performal() {
     setFormData((prev) => ({ ...prev, [field]: value }));
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setIsSubmitted(true);
+    setIsSubmitting(true);
+    setSubmitError(null);
+
+    const submission: FeedbackSubmission = {
+      personaKey: activePersona,
+      personaLabel: currentPersona.label,
+      name: formData.name,
+      date: formData.date,
+      academicSession: formData.academicSession,
+      rollNumber: activePersona === "students" ? formData.rollNumber : undefined,
+      programme: activePersona === "students" ? formData.programme : undefined,
+      department: activePersona === "students" ? formData.department : undefined,
+      semester: activePersona === "students" ? formData.semester : undefined,
+      ratings: currentPersona.parameters.map((param, idx) => ({
+        question: param,
+        rating: ratings[`${activePersona}-${idx}`] || "Not answered",
+      })),
+    };
+
+    try {
+      const feedbackService = getFeedbackService();
+      const result = await feedbackService.submit(submission);
+
+      if (result.success) {
+        setIsSubmitted(true);
+      } else {
+        setSubmitError(
+          result.message || "Failed to submit feedback. Please check your connection and try again."
+        );
+      }
+    } catch (err: unknown) {
+      const message =
+        err instanceof Error ? err.message : "A network error occurred. Please check your internet connection.";
+      setSubmitError(message);
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   const handleReset = () => {
     setIsSubmitted(false);
+    setSubmitError(null);
     setRatings({});
   };
 
@@ -148,6 +188,7 @@ export default function Performal() {
                   onClick={() => {
                     setActivePersona(item.key);
                     setIsSubmitted(false);
+                    setSubmitError(null);
                   }}
                   className={`flex items-center gap-2 px-5 py-2.5 rounded-xl font-mono text-xs sm:text-sm font-medium transition-all duration-300 ${
                     isSelected
@@ -454,6 +495,23 @@ export default function Performal() {
                 </div>
               </div>
 
+              {/* Error Message Display */}
+              {submitError && (
+                <div className="p-4 rounded-2xl bg-red-50 border border-red-200 text-red-800 text-xs font-mono flex items-center justify-between animate-in fade-in">
+                  <div className="flex items-center gap-2">
+                    <span className="text-base">⚠️</span>
+                    <span>{submitError}</span>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => setSubmitError(null)}
+                    className="text-red-500 hover:text-red-800 text-sm font-bold px-2 py-1"
+                  >
+                    ✕
+                  </button>
+                </div>
+              )}
+
               {/* Form Action Buttons */}
               <div className="pt-6 border-t border-black/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <p className="font-serif italic text-xs text-neutral-500">
@@ -462,16 +520,28 @@ export default function Performal() {
                 <div className="flex items-center gap-3">
                   <button
                     type="button"
+                    disabled={isSubmitting}
                     onClick={() => setRatings({})}
-                    className="px-5 py-2.5 rounded-full bg-white text-neutral-600 border border-black/15 font-mono text-xs hover:bg-neutral-100 transition-colors"
+                    className="px-5 py-2.5 rounded-full bg-white text-neutral-600 border border-black/15 font-mono text-xs hover:bg-neutral-100 transition-colors disabled:opacity-50"
                   >
                     Clear Answers
                   </button>
                   <button
                     type="submit"
-                    className="px-7 py-2.5 rounded-full bg-emerald-800 hover:bg-emerald-900 text-white font-mono text-xs font-semibold shadow-md transition-all hover:scale-105"
+                    disabled={isSubmitting}
+                    className="px-7 py-2.5 rounded-full bg-emerald-800 hover:bg-emerald-900 disabled:opacity-60 disabled:cursor-not-allowed text-white font-mono text-xs font-semibold shadow-md transition-all hover:scale-105 inline-flex items-center gap-2"
                   >
-                    Submit Proforma →
+                    {isSubmitting ? (
+                      <>
+                        <svg className="animate-spin -ml-1 mr-1.5 h-3.5 w-3.5 text-white" fill="none" viewBox="0 0 24 24">
+                          <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4"></circle>
+                          <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                        </svg>
+                        <span>Submitting Feedback...</span>
+                      </>
+                    ) : (
+                      <span>Submit Proforma →</span>
+                    )}
                   </button>
                 </div>
               </div>
