@@ -22,6 +22,7 @@ export default function AdmissionEnquiryForm() {
   });
 
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState<string | null>(null);
   const [isSubmitted, setIsSubmitted] = useState(false);
 
   const filteredCourses = allCourses.filter((course) => {
@@ -29,14 +30,37 @@ export default function AdmissionEnquiryForm() {
     return course.category === formData.selectedPathway;
   });
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setIsSubmitting(true);
+    setSubmitError(null);
 
-    setTimeout(() => {
-      setIsSubmitting(false);
+    try {
+      const res = await fetch("/api/admission-enquiry.php", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({
+          fullName: formData.fullName,
+          phone: formData.phone,
+          email: formData.email,
+          parentName: formData.fatherName,
+          currentClass: formData.qualification,
+          courseInterest: formData.selectedCourse || formData.selectedPathway,
+          message: formData.message,
+        }),
+      });
+      const result = await res.json();
+      if (!res.ok || !result.success) {
+        throw new Error(result.message || "Failed to submit admission enquiry.");
+      }
       setIsSubmitted(true);
-    }, 500);
+    } catch (err) {
+      setSubmitError(
+        err instanceof Error ? err.message : "Network error. Please call +91-98886-78516."
+      );
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   const handleDownloadProspectus = () => {
@@ -443,6 +467,12 @@ export default function AdmissionEnquiryForm() {
                     className="w-full py-2.5 bg-transparent border-b border-black/20 focus:border-neutral-950 text-neutral-950 text-sm font-light focus:outline-none transition-colors"
                   />
                 </div>
+
+                {submitError && (
+                  <p className="text-xs font-mono text-red-600 bg-red-50 border border-red-200 rounded-lg px-3.5 py-2.5">
+                    {submitError}
+                  </p>
+                )}
 
                 <div className="pt-4">
                   <button

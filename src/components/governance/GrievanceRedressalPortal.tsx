@@ -42,10 +42,14 @@ export default function GrievanceRedressalPortal({
     officerPhone: string;
   } | null>(null);
 
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState<string | null>(null);
   const [copied, setCopied] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    setIsSubmitting(true);
+    setSubmitError(null);
 
     const selectedCommittee =
       STATUTORY_COMMITTEES.find((c) => c.id === formData.committeeId) ||
@@ -55,18 +59,40 @@ export default function GrievanceRedressalPortal({
     const randomSuffix = Math.floor(1000 + Math.random() * 9000);
     const token = `UCP-GRV-2026-${randomSuffix}`;
 
-    setSubmittedTicket({
-      token,
-      date: new Date().toLocaleDateString("en-IN", {
-        day: "numeric",
-        month: "short",
-        year: "numeric",
-      }),
-      committeeName: selectedCommittee.name,
-      urgency: formData.urgency,
-      officer: presidingOfficer.name,
-      officerPhone: presidingOfficer.phone,
-    });
+    try {
+      const res = await fetch("/api/grievance.php", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({
+          ...formData,
+          committeeName: selectedCommittee.name,
+          token,
+        }),
+      });
+      const result = await res.json();
+      if (!res.ok || !result.success) {
+        throw new Error(result.message || "Failed to transmit docket.");
+      }
+
+      setSubmittedTicket({
+        token,
+        date: new Date().toLocaleDateString("en-IN", {
+          day: "numeric",
+          month: "short",
+          year: "numeric",
+        }),
+        committeeName: selectedCommittee.name,
+        urgency: formData.urgency,
+        officer: presidingOfficer.name,
+        officerPhone: presidingOfficer.phone,
+      });
+    } catch (err) {
+      setSubmitError(
+        err instanceof Error ? err.message : "Network error. Please contact the office directly."
+      );
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   const copyToken = () => {
@@ -438,13 +464,20 @@ export default function GrievanceRedressalPortal({
                   </span>
                 </label>
 
+                {submitError && (
+                  <p className="text-xs font-mono text-red-600 bg-red-50 border border-red-200 rounded-lg px-3.5 py-2.5">
+                    {submitError}
+                  </p>
+                )}
+
                 {/* Submit Action */}
                 <button
                   type="submit"
-                  className="w-full py-3.5 rounded-xl bg-[#1a1a1a] text-white font-mono font-bold text-xs uppercase tracking-wider hover:bg-neutral-800 transition-all flex items-center justify-center gap-2 shadow-md"
+                  disabled={isSubmitting}
+                  className="w-full py-3.5 rounded-xl bg-[#1a1a1a] text-white font-mono font-bold text-xs uppercase tracking-wider hover:bg-neutral-800 transition-all flex items-center justify-center gap-2 shadow-md disabled:opacity-50"
                 >
                   <Send className="w-4 h-4 text-emerald-400" />
-                  <span>Transmit Official Redressal Docket</span>
+                  <span>{isSubmitting ? "Transmitting Docket..." : "Transmit Official Redressal Docket"}</span>
                 </button>
               </form>
             </div>

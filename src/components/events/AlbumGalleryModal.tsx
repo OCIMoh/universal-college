@@ -216,26 +216,34 @@ export default function AlbumGalleryModal({ album, onClose }: AlbumGalleryModalP
             ref={thumbnailStripRef}
             className="flex items-center gap-2 overflow-x-auto py-1 max-w-7xl mx-auto scrollbar-none"
           >
-            {album.photos.map((photo, idx) => (
-              <button
-                key={photo + idx}
-                onClick={() => setActiveIdx(idx)}
-                className={`relative w-14 h-14 md:w-16 md:h-16 rounded-xl overflow-hidden flex-shrink-0 border-2 transition-all duration-200 ${
-                  activeIdx === idx
-                    ? "border-emerald-400 scale-105 shadow-[0_0_15px_rgba(52,211,153,0.4)]"
-                    : "border-white/15 opacity-50 hover:opacity-100 hover:border-white/40"
-                }`}
-              >
-                <Image
-                  src={photo}
-                  alt={`Thumb ${idx + 1}`}
-                  fill
-                  sizes="64px"
-                  loading="lazy"
-                  className="object-cover"
-                />
-              </button>
-            ))}
+            {album.photos.map((photo, idx) => {
+              // Only render thumbnails within ±8 of the active index (windowing)
+              // Always render the active one; skip far-away ones to avoid 100+ img nodes
+              const distance = Math.abs(idx - activeIdx);
+              const isVisible = distance <= 8;
+              return (
+                <button
+                  key={photo + idx}
+                  onClick={() => setActiveIdx(idx)}
+                  className={`relative w-14 h-14 md:w-16 md:h-16 rounded-xl overflow-hidden flex-shrink-0 border-2 transition-all duration-200 ${
+                    activeIdx === idx
+                      ? "border-emerald-400 scale-105 shadow-[0_0_15px_rgba(52,211,153,0.4)]"
+                      : "border-white/15 opacity-50 hover:opacity-100 hover:border-white/40"
+                  }`}
+                >
+                  {isVisible && (
+                    <Image
+                      src={photo}
+                      alt={`Thumb ${idx + 1}`}
+                      fill
+                      sizes="64px"
+                      loading="lazy"
+                      className="object-cover"
+                    />
+                  )}
+                </button>
+              );
+            })}
           </div>
         </div>
       )}

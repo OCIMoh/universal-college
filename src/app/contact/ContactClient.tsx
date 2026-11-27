@@ -73,12 +73,34 @@ export default function ContactClient() {
   });
 
   const [submittedToken, setSubmittedToken] = useState<string | null>(null);
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState<string | null>(null);
   const [copied, setCopied] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    const token = `UCP-INQ-2026-${Math.floor(1000 + Math.random() * 9000)}`;
-    setSubmittedToken(token);
+    setIsSubmitting(true);
+    setSubmitError(null);
+
+    try {
+      const res = await fetch("/api/contact.php", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify(formData),
+      });
+      const result = await res.json();
+      if (!res.ok || !result.success) {
+        throw new Error(result.message || "Failed to submit inquiry.");
+      }
+      const token = `UCP-INQ-2026-${Math.floor(1000 + Math.random() * 9000)}`;
+      setSubmittedToken(token);
+    } catch (err) {
+      setSubmitError(
+        err instanceof Error ? err.message : "Network error. Please call +91-98886-78516."
+      );
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   const copyToken = () => {
@@ -445,13 +467,20 @@ export default function ContactClient() {
                   />
                 </div>
 
+                {submitError && (
+                  <p className="text-xs font-mono text-red-600 bg-red-50 border border-red-200 rounded-lg px-3.5 py-2.5">
+                    {submitError}
+                  </p>
+                )}
+
                 {/* Submit Action */}
                 <button
                   type="submit"
-                  className="w-full py-3.5 rounded-xl bg-neutral-900 text-white font-mono font-bold text-xs uppercase tracking-wider hover:bg-neutral-800 transition-all flex items-center justify-center gap-2 shadow-md"
+                  disabled={isSubmitting}
+                  className="w-full py-3.5 rounded-xl bg-neutral-900 text-white font-mono font-bold text-xs uppercase tracking-wider hover:bg-neutral-800 transition-all flex items-center justify-center gap-2 shadow-md disabled:opacity-50"
                 >
                   <Send className="w-4 h-4 text-emerald-400" />
-                  <span>Transmit Official Inquiry to Admission Desk</span>
+                  <span>{isSubmitting ? "Transmitting Inquiry..." : "Transmit Official Inquiry to Admission Desk"}</span>
                 </button>
               </form>
             )}
