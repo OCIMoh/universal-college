@@ -34,7 +34,7 @@ const DEPARTMENT_HELPLINES = [
     scope: `MRSPTU degrees, PSOU programs${SHOW_NIOS ? ", NIOS skill courses" : ""}${SHOW_ITI ? ", ITI trades" : ""} & admission counseling.`,
   },
   {
-    title: "Directorate & Executive Office",
+    title: "Director's Office",
     incharge: "Dr. Amrish Dhawan (Director)",
     phone: "+91-97791-46689",
     email: "universalpatran@gmail.com",
@@ -123,7 +123,7 @@ export default function ContactClient() {
       <SubpageHero
         kicker="Direct Institutional Helpdesk • Regional Outreach • Campus Coordinates"
         title="Contact & Helpdesk"
-        subtitle="Direct lines to collegiate leadership, admission scrutiny counselors, scholarship coordinators, and campus travel directions under Dashmesh Charitable Trust."
+        subtitle="Direct lines to collegiate leadership, admission counselors, scholarship coordinators, and campus travel directions under Dashmesh Charitable Trust."
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "Contact Us" },
@@ -138,7 +138,7 @@ export default function ContactClient() {
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-6 border-b border-black/10">
             <div className="space-y-3 max-w-2xl">
               <span className="text-[11px] font-mono tracking-[0.25em] uppercase text-emerald-800 font-semibold">
-                [01 / ORAL HELPLINES DIRECTORY]
+                Department Helplines
               </span>
               <h2 className="text-3xl sm:text-5xl font-serif font-bold text-neutral-900 tracking-tight">
                 Departmental Information Desks.
@@ -211,7 +211,7 @@ export default function ContactClient() {
           <div className="lg:col-span-5 space-y-8">
             <div className="space-y-4">
               <span className="text-[11px] font-mono tracking-[0.25em] uppercase text-emerald-800 font-semibold block">
-                [02 / CAMPUS COORDINATES]
+                Campus Address
               </span>
               <h2 className="font-serif font-bold text-3xl sm:text-4xl text-neutral-900 tracking-tight">
                 Arrival &amp; Geographic Location.
@@ -300,7 +300,7 @@ export default function ContactClient() {
           <div className="lg:col-span-7 rounded-2xl border border-black/10 bg-white p-6 sm:p-10 shadow-sm space-y-6">
             <div className="border-b border-black/10 pb-4">
               <span className="text-[11px] font-mono tracking-widest uppercase text-emerald-800 font-semibold block">
-                [03 / ELECTRONIC INQUIRY TRANSMISSION]
+                Online Inquiry
               </span>
               <h3 className="font-serif font-bold text-2xl sm:text-3xl text-neutral-900 mt-1">
                 Formal Inquiry &amp; Campus Visit Request
@@ -324,7 +324,7 @@ export default function ContactClient() {
                     Transmission Acknowledged
                   </h4>
                   <p className="text-xs text-neutral-600 max-w-md mx-auto">
-                    Your inquiry has been assigned to the admission scrutiny cell. Please quote the reference token below for any follow-up communications.
+                    Your inquiry has been assigned to the admission cell. Please quote the reference token below for any follow-up communications.
                   </p>
                 </div>
 
@@ -494,7 +494,7 @@ export default function ContactClient() {
           <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-4 border-b border-black/10 pb-4">
             <div>
               <span className="text-[11px] font-mono tracking-widest uppercase text-emerald-800 font-semibold block">
-                [04 / SATELLITE GEOLOCATION]
+                Campus Map
               </span>
               <h3 className="font-serif font-bold text-2xl sm:text-3xl text-neutral-900 mt-1">
                 Patran Campus Interactive Map

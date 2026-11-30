@@ -32,7 +32,7 @@ export default function GovernanceModal({ data, onClose }: GovernanceModalProps)
         <div className="flex items-center justify-between text-xs text-white/50 w-full">
           <span>Dashmesh Charitable Trust Governance System</span>
           <span className="text-white/40 text-[11px] font-mono tracking-wider uppercase">
-            Statutory Dossier
+            Governance Policy
           </span>
         </div>
       }

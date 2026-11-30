@@ -16,7 +16,7 @@ export default function AdmissionScheduleStrip() {
               </span>
             </div>
             <h2 className="text-editorial text-2xl md:text-3xl font-bold tracking-tight text-white">
-              Admissions Timetable & Live Scrutiny Windows
+              Admissions Timetable & Counseling Dates
             </h2>
           </div>
 

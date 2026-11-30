@@ -10,23 +10,12 @@ export default function IqacQualityFramework() {
         {/* ================= SECTION HEADER ================= */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-10 pb-12 border-b border-white/10">
           <div className="max-w-3xl space-y-6">
-            <div className="flex items-center gap-3">
-              <span className="text-[11px] font-mono tracking-[0.25em] uppercase text-amber-300/90 font-semibold">
-                [04 / QUALITY ACCREDITATION ARCHIVE]
-              </span>
-              <span className="w-1 h-1 rounded-full bg-white/30" />
-              <span className="text-[11px] font-mono uppercase tracking-widest text-white/50">
-                NEP 2020 Pedagogical Benchmark
-              </span>
-            </div>
-
             <h2 className="text-editorial text-4xl sm:text-6xl md:text-7xl font-bold tracking-tight text-white leading-[1.06]">
-              IQAC &amp; NAAC Framework.
+              IQAC &amp; Quality Criteria.
             </h2>
-
-            <p className="text-base sm:text-lg text-white/70 font-light leading-relaxed max-w-2xl">
-              The Internal Quality Assurance Cell (IQAC) institutionalizes outcome-based education (OBE), pedagogical innovation, faculty development, and community impact benchmarks across all degree wings.
-            </p>
+              <p className="text-base sm:text-lg text-white/75 font-light leading-relaxed max-w-3xl">
+                In pursuance of its Action Plan for performance evaluation, assessment and accreditation and quality up-gradation of institutions of higher education, the National Assessment and Accreditation Council (NAAC), Bangalore suggested that every accredited institution should establish an Internal Quality Assurance Cell (IQAC) as a quality sustenance measure. Since quality enhancement is a continuous process, the IQAC will become a part of the institution&rsquo;s system and work towards realisation of the goals of quality enhancement and sustenance. The prime task of the IQAC is to develop a system for conscious, consistent and catalytic improvement in the overall performance of institutions. For this, during the post-accreditation period, it will channelize all efforts and measures of the Institution towards promoting its holistic academic excellence. The Universal College have established the IQAC cell in keeping up with NAAC guidelines, for continuous improvements in different domains.
+              </p>
           </div>
 
           <div className="flex items-center gap-6 font-mono text-xs text-white/60">
@@ -48,7 +37,7 @@ export default function IqacQualityFramework() {
             <div className="flex items-center gap-3">
               <Award className="w-5 h-5 text-amber-400" />
               <h3 className="font-serif font-bold text-xl sm:text-2xl text-white">
-                IQAC Executive Directorate Composition
+                IQAC Committee
               </h3>
             </div>
             <span className="text-xs font-mono text-white/40">
@@ -87,7 +76,6 @@ export default function IqacQualityFramework() {
         <div className="space-y-6">
           <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 border-b border-white/10 pb-4">
             <h3 className="text-xl sm:text-2xl font-bold font-serif text-white tracking-tight flex items-center gap-3">
-              <span className="text-amber-400 font-mono text-sm font-normal">/ 04.1</span>
               <span>The Seven Institutional Quality Criteria</span>
             </h3>
             <span className="text-xs font-mono text-white/40 tracking-wider">

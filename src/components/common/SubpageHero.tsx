@@ -12,7 +12,7 @@ export interface SubpageHeroImage {
 }
 
 interface SubpageHeroProps {
-  kicker: string;
+  kicker?: string;
   title: string;
   subtitle: string;
   breadcrumbs?: { label: string; href?: string }[];
@@ -120,12 +120,14 @@ export default function SubpageHero({
         </nav>
 
         {/* Kicker badge */}
-        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 backdrop-blur-md mb-4">
-          <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
-          <span className="text-[10px] md:text-[11px] font-mono tracking-[0.25em] uppercase text-emerald-300 font-medium">
-            {kicker}
-          </span>
-        </div>
+        {kicker && (
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 backdrop-blur-md mb-4">
+            <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
+            <span className="text-[10px] md:text-[11px] font-mono tracking-[0.25em] uppercase text-emerald-300 font-medium">
+              {kicker}
+            </span>
+          </div>
+        )}
 
         {/* Main Title */}
         <h1 className="text-editorial text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-bold tracking-tight text-white mb-6 leading-[0.95] drop-shadow-[0_4px_24px_rgba(0,0,0,0.85)]">

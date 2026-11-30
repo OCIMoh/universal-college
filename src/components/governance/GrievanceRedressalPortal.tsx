@@ -111,7 +111,7 @@ export default function GrievanceRedressalPortal({
           <div className="max-w-3xl space-y-6">
             <div className="flex items-center gap-3">
               <span className="text-[11px] font-mono tracking-[0.25em] uppercase text-emerald-800 font-semibold">
-                [03 / CONFIDENTIAL OMBUDSMAN DESK]
+                Grievance Form
               </span>
               <span className="w-1 h-1 rounded-full bg-black/30" />
               <span className="text-[11px] font-mono uppercase tracking-widest text-neutral-500">
@@ -120,7 +120,7 @@ export default function GrievanceRedressalPortal({
             </div>
 
             <h2 className="text-editorial text-4xl sm:text-6xl md:text-7xl font-bold tracking-tight text-[#111111] leading-[1.06]">
-              Institutional Redressal Desk.
+              Grievance Redressal.
             </h2>
 
             <p className="text-base sm:text-lg text-neutral-600 font-light leading-relaxed max-w-2xl">
@@ -148,7 +148,7 @@ export default function GrievanceRedressalPortal({
                     Official Statutory Docket Filed
                   </span>
                   <h3 className="text-xl sm:text-2xl font-serif font-bold text-neutral-900">
-                    Registration Receipt Voucher
+                    Submission Receipt
                   </h3>
                 </div>
               </div>
@@ -221,7 +221,7 @@ export default function GrievanceRedressalPortal({
                   Statutory Rights &amp; Protections
                 </span>
                 <h3 className="font-serif font-bold text-2xl sm:text-3xl text-neutral-900">
-                  Zero-Retribution Safeguards.
+                  Confidentiality &amp; Protection.
                 </h3>
                 <p className="text-sm text-neutral-600 leading-relaxed font-light">
                   All submissions are logged into the central institutional statutory ledger. The identity of complainants is protected under strict confidentiality ordinances.
@@ -448,21 +448,6 @@ export default function GrievanceRedressalPortal({
                     className="w-full px-3.5 py-2.5 rounded-lg border border-black/15 bg-[#fcfcfb] text-neutral-900 text-xs font-mono placeholder:text-neutral-400 focus:outline-none focus:border-neutral-900 focus:bg-white transition-colors"
                   />
                 </div>
-
-                {/* Confidentiality Toggle */}
-                <label className="flex items-start gap-3 cursor-pointer select-none">
-                  <input
-                    type="checkbox"
-                    checked={formData.isConfidential}
-                    onChange={(e) =>
-                      setFormData({ ...formData, isConfidential: e.target.checked })
-                    }
-                    className="mt-0.5 rounded border-black/20 text-emerald-600 focus:ring-emerald-500"
-                  />
-                  <span className="text-xs text-neutral-600 leading-relaxed font-light">
-                    <strong className="text-neutral-800 font-semibold">Request Strict Confidentiality:</strong> Transmit this docket solely to the committee presiding officer.
-                  </span>
-                </label>
 
                 {submitError && (
                   <p className="text-xs font-mono text-red-600 bg-red-50 border border-red-200 rounded-lg px-3.5 py-2.5">

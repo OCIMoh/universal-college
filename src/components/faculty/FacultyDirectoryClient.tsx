@@ -91,7 +91,7 @@ export default function FacultyDirectoryClient() {
               <div className="flex items-center gap-2">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-700" />
                 <span className="text-[10px] md:text-[11px] font-mono uppercase tracking-[0.25em] text-emerald-800 font-semibold">
-                  Academic Gazette • Official Personnel Rolls
+                  Faculty Directory
                 </span>
               </div>
               <h2 className="text-3xl sm:text-4xl font-serif font-normal text-neutral-900 tracking-tight">
@@ -171,7 +171,7 @@ export default function FacultyDirectoryClient() {
                 <span className="font-semibold text-neutral-800">Collegiate Wing Register:</span>
               </div>
               <span className="text-neutral-400 hidden md:inline">
-                Select discipline to refine active gazette
+                Filter by department
               </span>
             </div>
 
@@ -353,7 +353,7 @@ export default function FacultyDirectoryClient() {
                     <th className="py-4 px-6">Department Wing</th>
                     <th className="py-4 px-6">Academic Qualifications</th>
                     <th className="py-4 px-6">Experience</th>
-                    <th className="py-4 px-6 text-right">Dossier</th>
+                    <th className="py-4 px-6 text-right">Profile</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-black/10 text-neutral-800">
@@ -634,7 +634,7 @@ export default function FacultyDirectoryClient() {
                   onClick={() => setActiveMemberModal(null)}
                   className="px-5 py-2.5 rounded-xl bg-neutral-900 text-white font-mono text-xs font-semibold hover:bg-neutral-800 transition-colors"
                 >
-                  Close Dossier
+                  Close
                 </button>
               </div>
             </div>

@@ -87,17 +87,6 @@ export default function StatutoryCommitteesDirectory({
         {/* ================= SECTION HEADER ================= */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-10 pb-12 border-b border-black/10">
           <div className="max-w-3xl space-y-4">
-            <div className="flex items-center gap-2">
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-600" />
-              <span className="text-[11px] font-mono tracking-[0.25em] uppercase text-emerald-800 font-semibold">
-                Statutory Oversight Directory
-              </span>
-              <span className="text-neutral-400 font-mono text-xs">•</span>
-              <span className="text-[11px] font-mono uppercase tracking-widest text-neutral-500">
-                UGC &amp; AICTE Ordinance Rosters
-              </span>
-            </div>
-
             <h2 className="text-editorial text-4xl sm:text-6xl md:text-7xl font-bold tracking-tight text-neutral-950 leading-[1.06]">
               Statutory Committees.
             </h2>
@@ -149,11 +138,10 @@ export default function StatutoryCommitteesDirectory({
               <button
                 key={cat}
                 onClick={() => setSelectedCategory(cat)}
-                className={`px-3 py-1.5 rounded-lg border transition-all ${
-                  selectedCategory === cat
+                className={`px-3 py-1.5 rounded-lg border transition-all ${selectedCategory === cat
                     ? "bg-neutral-950 text-white font-semibold border-neutral-950 shadow-sm"
                     : "bg-white text-neutral-600 border-black/10 hover:text-black hover:border-black/20"
-                }`}
+                  }`}
               >
                 {cat}
               </button>
@@ -190,11 +178,10 @@ export default function StatutoryCommitteesDirectory({
                   <button
                     key={c.id}
                     onClick={() => setActiveCommitteeId(c.id)}
-                    className={`w-full text-left p-4 rounded-xl border transition-all duration-200 flex items-center justify-between gap-3 group ${
-                      isSelected
+                    className={`w-full text-left p-4 rounded-xl border transition-all duration-200 flex items-center justify-between gap-3 group ${isSelected
                         ? "bg-emerald-50/70 border-emerald-700/80 shadow-md ring-1 ring-emerald-700/20 text-neutral-950"
                         : "bg-white border-black/10 hover:bg-neutral-50 hover:border-black/20 text-neutral-700"
-                    }`}
+                      }`}
                   >
                     <div className="space-y-1 min-w-0">
                       <div className="flex items-center gap-2">
@@ -214,11 +201,10 @@ export default function StatutoryCommitteesDirectory({
                     </div>
 
                     <ChevronRight
-                      className={`w-4 h-4 shrink-0 transition-transform ${
-                        isSelected
+                      className={`w-4 h-4 shrink-0 transition-transform ${isSelected
                           ? "text-emerald-700 translate-x-1"
                           : "text-neutral-300 group-hover:text-neutral-600"
-                      }`}
+                        }`}
                     />
                   </button>
                 );

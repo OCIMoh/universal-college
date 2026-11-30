@@ -22,17 +22,6 @@ export default function GoverningBodySection() {
         {/* ================= SECTION EDITORIAL HEADER ================= */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-10 pb-12 border-b border-black/10">
           <div className="max-w-3xl space-y-4">
-            <div className="flex items-center gap-2">
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-600" />
-              <span className="text-[11px] font-mono tracking-[0.25em] uppercase text-emerald-800 font-semibold">
-                Apex Fiduciary Governance
-              </span>
-              <span className="text-neutral-400 font-mono text-xs">•</span>
-              <span className="text-[11px] font-mono uppercase tracking-widest text-neutral-500">
-                Dashmesh Charitable Trust (Regd. 1860)
-              </span>
-            </div>
-
             <h2 className="text-editorial text-4xl sm:text-6xl md:text-7xl font-bold tracking-tight text-neutral-950 leading-[1.06]">
               Board of Governors.
             </h2>
@@ -65,7 +54,6 @@ export default function GoverningBodySection() {
         <div className="space-y-10">
           <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 border-b border-black/10 pb-4">
             <h3 className="text-xl sm:text-2xl font-bold text-neutral-950 tracking-tight flex items-center gap-3">
-              <span className="text-emerald-700 font-mono text-sm font-normal">/ 01.1</span>
               <span>Executive Officers &amp; Presiding Trustees</span>
             </h3>
             <span className="text-xs font-mono text-neutral-500 tracking-wider">
@@ -155,7 +143,6 @@ export default function GoverningBodySection() {
         <div className="space-y-8 pt-4">
           <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 border-b border-black/10 pb-4">
             <h3 className="text-xl sm:text-2xl font-bold text-neutral-950 tracking-tight flex items-center gap-3">
-              <span className="text-emerald-700 font-mono text-sm font-normal">/ 01.2</span>
               <span>Regulatory Nominees &amp; Trust Fiduciaries</span>
             </h3>
             <span className="text-xs font-mono text-neutral-500 tracking-wider">
@@ -205,7 +192,7 @@ export default function GoverningBodySection() {
                 <span>Statutory Administrative Architecture</span>
               </div>
               <h3 className="text-3xl sm:text-4xl font-bold font-serif text-neutral-950 tracking-tight">
-                Institutional Organogram Schematic.
+                Institutional Organogram.
               </h3>
               <p className="text-sm text-neutral-600 leading-relaxed font-light">
                 Formal structural hierarchy established under the Dashmesh Charitable Trust. Governs the relationship between the Board of Governors, Academic Directorate, Statutory Oversight Cells, and Student Bodies.
