@@ -104,7 +104,7 @@ export default function GrievanceRedressalPortal({
   };
 
   return (
-    <section id="grievance-portal" className="relative w-full py-28 px-6 md:px-12 bg-[#f9f9f7] text-[#1a1a1a] border-b border-black/10 overflow-hidden">
+    <section id="grievance-portal" className="relative w-full py-20 px-6 md:px-12 bg-[#f9f9f7] text-[#1a1a1a] border-b border-black/10 overflow-hidden">
       <div className="max-w-7xl mx-auto space-y-16 relative z-10">
         {/* ================= SECTION HEADER ================= */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-10 pb-12 border-b border-black/10">
@@ -402,11 +402,10 @@ export default function GrievanceRedressalPortal({
                         type="button"
                         key={item.label}
                         onClick={() => setFormData({ ...formData, urgency: item.label })}
-                        className={`p-3 rounded-lg border text-left transition-all ${
-                          formData.urgency === item.label
+                        className={`p-3 rounded-lg border text-left transition-all ${formData.urgency === item.label
                             ? "bg-[#1a1a1a] text-white font-semibold border-[#1a1a1a] shadow-sm"
                             : "bg-[#fcfcfb] text-neutral-700 border-black/10 hover:border-black/30"
-                        }`}
+                          }`}
                       >
                         <span className="text-xs font-mono block">{item.label}</span>
                         <span className={`text-[10px] block mt-0.5 ${formData.urgency === item.label ? "text-white/70" : "text-neutral-500"}`}>{item.desc}</span>

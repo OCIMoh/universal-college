@@ -11,7 +11,7 @@ import {
 export default function MandatoryDisclosuresVault() {
 
   return (
-    <section id="disclosures" className="relative w-full py-28 px-6 md:px-12 bg-[#f9f9f7] text-[#1a1a1a] border-b border-black/10 overflow-hidden">
+    <section id="disclosures" className="relative w-full py-20 px-6 md:px-12 bg-[#f9f9f7] text-[#1a1a1a] border-b border-black/10 overflow-hidden">
       <div className="max-w-7xl mx-auto space-y-20 relative z-10">
         {/* ================= SECTION HEADER ================= */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-10 pb-12 border-b border-black/10">

@@ -17,7 +17,7 @@ export default function GoverningBodySection() {
   const regulatoryNominees = GOVERNING_BODY.slice(5);
 
   return (
-    <section id="governing-body" className="relative w-full py-28 px-6 md:px-12 bg-[#f9f9f7] text-[#1a1a1a] border-b border-black/10 overflow-hidden">
+    <section id="governing-body" className="relative w-full py-20 px-6 md:px-12 bg-[#f9f9f7] text-[#1a1a1a] border-b border-black/10 overflow-hidden">
       <div className="max-w-7xl mx-auto space-y-24 relative z-10">
         {/* ================= SECTION EDITORIAL HEADER ================= */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-10 pb-12 border-b border-black/10">
@@ -250,7 +250,7 @@ export default function GoverningBodySection() {
         {/* ================= MANDATORY PUBLIC DISCLOSURES SECTION ================= */}
         <div id="mandatory-disclosures-dossier" className="border border-black/10 rounded-3xl bg-white p-8 md:p-12 shadow-sm">
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-8 sm:gap-12">
-            
+
             {/* Left Column: Official Heading, Legal Narrative & Primary Download Action */}
             <div className="space-y-5 max-w-2xl">
               <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-emerald-800 font-semibold">

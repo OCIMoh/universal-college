@@ -925,3 +925,71 @@ export const MANDATORY_DISCLOSURES: MandatoryDisclosureRecord[] = [
     downloadLabel: "RTI Guidelines & Application Form",
   },
 ];
+
+export interface IqacMeeting {
+  label: string;
+  date: string;
+  pdfUrl: string;
+}
+
+export interface IqacMeetingYear {
+  year: string;
+  meetings: IqacMeeting[];
+  note?: string;
+}
+
+export const IQAC_MEETINGS: IqacMeetingYear[] = [
+  {
+    year: "IQAC 2018",
+    meetings: [
+      { label: "1st Meeting", date: "02 April 2018", pdfUrl: "/docs/iqac/meeting-01.pdf" },
+      { label: "2nd Meeting", date: "11 July 2018", pdfUrl: "/docs/iqac/meeting-02.pdf" },
+      { label: "3rd Meeting", date: "09 Oct 2018", pdfUrl: "/docs/iqac/meeting-03.pdf" },
+      { label: "4th Meeting", date: "10 Dec 2018", pdfUrl: "/docs/iqac/meeting-04.pdf" },
+    ],
+  },
+  {
+    year: "IQAC 2019",
+    meetings: [
+      { label: "5th Meeting", date: "07 Jan 2019", pdfUrl: "/docs/iqac/meeting-05.pdf" },
+      { label: "6th Meeting", date: "18 April 2019", pdfUrl: "/docs/iqac/meeting-06.pdf" },
+      { label: "7th Meeting", date: "11 June 2019", pdfUrl: "/docs/iqac/meeting-07.pdf" },
+      { label: "8th Meeting", date: "20 November 2019", pdfUrl: "/docs/iqac/meeting-08.pdf" },
+    ],
+  },
+  {
+    year: "IQAC 2020",
+    meetings: [
+      { label: "9th Meeting", date: "06 June 2020", pdfUrl: "/docs/iqac/meeting-09.pdf" },
+      { label: "10th Meeting", date: "14 April 2020", pdfUrl: "/docs/iqac/meeting-10.pdf" },
+      { label: "11th Meeting", date: "22 July 2020", pdfUrl: "/docs/iqac/meeting-11.pdf" },
+      { label: "12th Meeting", date: "30 November 2020", pdfUrl: "/docs/iqac/meeting-12.pdf" },
+    ],
+  },
+  {
+    year: "IQAC 2021",
+    meetings: [
+      { label: "13th Meeting", date: "04 January 2021", pdfUrl: "/docs/iqac/meeting-13.pdf" },
+      { label: "14th Meeting", date: "03 May 2021", pdfUrl: "/docs/iqac/meeting-14.pdf" },
+      { label: "15th Meeting", date: "11 August 2021", pdfUrl: "/docs/iqac/meeting-15.pdf" },
+      { label: "16th Meeting", date: "22 December 2021", pdfUrl: "/docs/iqac/meeting-16.pdf" },
+    ],
+  },
+  {
+    year: "IQAC 2022",
+    meetings: [
+      { label: "17th Meeting", date: "07 February 2022", pdfUrl: "/docs/iqac/meeting-17.pdf" },
+      { label: "18th Meeting", date: "14 June 2022", pdfUrl: "/docs/iqac/meeting-18.pdf" },
+      { label: "19th Meeting", date: "03 September 2022", pdfUrl: "/docs/iqac/meeting-19.pdf" },
+      { label: "20th Meeting", date: "27 December 2022", pdfUrl: "/docs/iqac/meeting-20.pdf" },
+    ],
+  },
+  {
+    year: "IQAC 2023",
+    meetings: [
+      { label: "21st Meeting", date: "21 February 2023", pdfUrl: "/docs/iqac/meeting-21.pdf" },
+      { label: "22nd Meeting", date: "05 June 2023", pdfUrl: "/docs/iqac/meeting-22.pdf" },
+      { label: "23rd Meeting", date: "02 Oct 2023", pdfUrl: "/docs/iqac/meeting-23.pdf" },
+    ],
+  },
+];
