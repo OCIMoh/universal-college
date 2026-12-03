@@ -1,13 +1,12 @@
 <?php
+require_once __DIR__ . '/resend_mailer.php';
 
-
-$PRODUCTION_EMAIL = "universalpatran@gmail.com";
-
-$to = $PRODUCTION_EMAIL;
+$to = PRODUCTION_EMAIL;
 
 $allowedOrigins = [
     "https://universalcollegepatran.in",
     "https://www.universalcollegepatran.in",
+    "https://universal-college-patran.vercel.app",
 ];
 
 $origin = $_SERVER['HTTP_ORIGIN'] ?? '';
@@ -169,26 +168,18 @@ $htmlContent .= "
 </html>
 ";
 
-// Email headers for HTML delivery
-$headers  = "MIME-Version: 1.0\r\n";
-$headers .= "Content-Type: text/html; charset=UTF-8\r\n";
-$headers .= "From: Universal College IQAC <no-reply@universalcollegepatran.in>\r\n";
-$headers .= "Reply-To: universalpatran@gmail.com\r\n";
-$headers .= "X-Mailer: PHP/" . phpversion();
+// Send email via Resend
+$res = sendResendEmail("Universal College IQAC", $to, $subject, $htmlContent);
 
-// Send email
-$sent = @mail($to, $subject, $htmlContent, $headers);
-
-if ($sent) {
+if ($res['ok']) {
     echo json_encode([
         "success" => true,
         "message" => "Feedback successfully submitted and delivered."
     ]);
 } else {
-    // If native mail() fails (e.g. host configuration issue), return helpful error
     http_response_code(500);
     echo json_encode([
         "success" => false,
-        "message" => "Unable to dispatch email from Hostinger PHP mailer. Please check mail server settings."
+        "message" => $res['error'] ?? "Unable to dispatch email. Please try again later."
     ]);
 }

@@ -60,7 +60,8 @@ export default function GrievanceRedressalPortal({
     const token = `UCP-GRV-2026-${randomSuffix}`;
 
     try {
-      const res = await fetch("/api/grievance.php", {
+      const apiBase = process.env.NEXT_PUBLIC_API_BASE || "";
+      const res = await fetch(`${apiBase}/api/grievance.php`, {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify({

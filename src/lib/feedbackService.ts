@@ -91,7 +91,8 @@ export class Web3FormsService implements IFeedbackService {
  */
 export class PhpMailerService implements IFeedbackService {
   async submit(data: FeedbackSubmission): Promise<FeedbackResult> {
-    const endpoint = process.env.NEXT_PUBLIC_PHP_FEEDBACK_ENDPOINT || "/api/feedback.php";
+    const apiBase = process.env.NEXT_PUBLIC_API_BASE || "";
+    const endpoint = process.env.NEXT_PUBLIC_PHP_FEEDBACK_ENDPOINT || `${apiBase}/api/feedback.php`;
 
     const response = await fetch(endpoint, {
       method: "POST",

@@ -1,11 +1,12 @@
 <?php
+require_once __DIR__ . '/resend_mailer.php';
 
-$PRODUCTION_EMAIL = "universalpatran@gmail.com";
-$to = $PRODUCTION_EMAIL;
+$to = PRODUCTION_EMAIL;
 
 $allowedOrigins = [
     "https://universalcollegepatran.in",
     "https://www.universalcollegepatran.in",
+    "https://universal-college-patran.vercel.app",
 ];
 
 $origin = $_SERVER['HTTP_ORIGIN'] ?? '';
@@ -128,17 +129,12 @@ $htmlContent = "
 </html>
 ";
 
-$headers  = "MIME-Version: 1.0\r\n";
-$headers .= "Content-Type: text/html; charset=UTF-8\r\n";
-$headers .= "From: Universal College Admissions <no-reply@universalcollegepatran.in>\r\n";
-$headers .= $replyToHeader;
-$headers .= "X-Mailer: PHP/" . phpversion();
+$replyTo = filter_var($data['email'] ?? '', FILTER_VALIDATE_EMAIL) ? $data['email'] : null;
+$res = sendResendEmail("Universal College Admissions", $to, $subject, $htmlContent, $replyTo);
 
-$sent = @mail($to, $subject, $htmlContent, $headers);
-
-if ($sent) {
+if ($res['ok']) {
     echo json_encode(["success" => true, "message" => "Admission enquiry registered successfully."]);
 } else {
     http_response_code(500);
-    echo json_encode(["success" => false, "message" => "Unable to submit enquiry. Please call +91-98886-78516 directly."]);
+    echo json_encode(["success" => false, "message" => $res['error'] ?? "Unable to submit enquiry. Please call +91-98886-78516 directly."]);
 }

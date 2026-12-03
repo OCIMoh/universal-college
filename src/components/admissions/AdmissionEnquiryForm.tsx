@@ -36,7 +36,8 @@ export default function AdmissionEnquiryForm() {
     setSubmitError(null);
 
     try {
-      const res = await fetch("/api/admission-enquiry.php", {
+      const apiBase = process.env.NEXT_PUBLIC_API_BASE || "";
+      const res = await fetch(`${apiBase}/api/admission-enquiry.php`, {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify({
@@ -65,13 +66,13 @@ export default function AdmissionEnquiryForm() {
 
   const handleDownloadProspectus = () => {
     alert(
-      "Universal College, Patran — Official Prospectus 2026-27 download initiated.\nYou may also collect the hardbound graphic copy from the On-Campus Admission Cell."
+      "Universal College, Patran - Official Prospectus 2026-27 download initiated.\nYou may also collect the hardbound graphic copy from the On-Campus Admission Cell."
     );
   };
 
   const handleDownloadDisclosure = () => {
     alert(
-      "Universal College, Patran — Mandatory Regulatory Disclosure (AICTE / UGC / MRSPTU / DTE) document downloaded."
+      "Universal College, Patran - Mandatory Regulatory Disclosure (AICTE / UGC / MRSPTU / DTE) document downloaded."
     );
   };
 
@@ -361,7 +362,7 @@ export default function AdmissionEnquiryForm() {
                       className="w-full py-2.5 bg-transparent border-b border-black/20 focus:border-neutral-950 text-neutral-950 text-sm focus:outline-none transition-colors cursor-pointer"
                     >
                       <option value="General">General / Open Merit</option>
-                      <option value="SC">Scheduled Caste (SC) — 100% PMSS Waiver</option>
+                      <option value="SC">Scheduled Caste (SC) - 100% PMSS Waiver</option>
                       <option value="Minority">Minority Community (Sikh, Muslim, Christian)</option>
                       <option value="BC">Backward Class (BC / OBC)</option>
                       <option value="Other">Other / Physically Challenged</option>

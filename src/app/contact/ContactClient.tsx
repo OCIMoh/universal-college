@@ -83,7 +83,8 @@ export default function ContactClient() {
     setSubmitError(null);
 
     try {
-      const res = await fetch("/api/contact.php", {
+      const apiBase = process.env.NEXT_PUBLIC_API_BASE || "";
+      const res = await fetch(`${apiBase}/api/contact.php`, {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify(formData),
@@ -436,12 +437,12 @@ export default function ContactClient() {
                     }
                     className="w-full px-3.5 py-2.5 rounded-lg border border-black/15 bg-[#fcfcfb] text-neutral-900 focus:outline-none focus:border-neutral-900 focus:bg-white transition-colors"
                   >
-                    <option value="BCA Hons (MRSPTU)">BCA Hons — Computer Science (MRSPTU)</option>
-                    <option value="B.Com Hons (MRSPTU)">B.Com Hons — Commerce &amp; Accounting (MRSPTU)</option>
+                    <option value="BCA Hons (MRSPTU)">BCA Hons - Computer Science (MRSPTU)</option>
+                    <option value="B.Com Hons (MRSPTU)">B.Com Hons - Commerce &amp; Accounting (MRSPTU)</option>
                     <option value="BA Computer Science (MRSPTU)">BA Computer Science (MRSPTU)</option>
                     <option value="B.Sc Fashion Technology (MRSPTU)">B.Sc Fashion Technology (MRSPTU)</option>
                     <option value="M.Sc Computer Science (MRSPTU)">M.Sc Computer Science (MRSPTU)</option>
-                    <option value="PGDCA (MRSPTU)">PGDCA — Post Graduate Diploma in Computer Apps</option>
+                    <option value="PGDCA (MRSPTU)">PGDCA - Post Graduate Diploma in Computer Apps</option>
                     <option value="Nursing Assistant Certificate (MRSPTU)">Nursing Assistant Certificate (MRSPTU)</option>
                     <option value="PSOU Open Degree / Diploma">PSOU Open Degree / Diploma Program</option>
                     {SHOW_NIOS && <option value="NIOS Vocational Certification">NIOS Vocational Certification</option>}
