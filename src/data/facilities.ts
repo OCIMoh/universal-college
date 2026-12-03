@@ -57,7 +57,7 @@ export const INFRASTRUCTURE_PHILOSOPHY: InfrastructurePriority[] = [
 export const OFFICIAL_CAMPUS_PROMISE = {
   quote: "More than building spaces, we are building opportunities for learning, skills, participation and growth.",
   vision: "Our campus is not a finished structure; it is a continuously evolving environment built around the changing needs and aspirations of our students.",
-  source: "Universal College Patran — Campus Development Vision (site map content.docx.pdf, Page 21)",
+  source: "Universal College Patran - Campus Development Vision (site map content.docx.pdf, Page 21)",
 };
 
 export const CAMPUS_ZONES = [
@@ -342,7 +342,7 @@ export const FACILITIES_DATA: Facility[] = [
     id: "sports-facilities",
     name: "Sports Facilities (Ground & Sports Room)",
     zone: "Sports, Athletics & Cadet Training",
-    tagline: "Learn. Play. Compete. Grow — Supporting physical fitness, teamwork and discipline",
+    tagline: "Learn. Play. Compete. Grow - Supporting physical fitness, teamwork and discipline",
     description:
       "The college provides sports facilities that encourage students to maintain physical fitness, discipline, teamwork and a healthy competitive spirit. The sports ground and sports room support participation in sports and physical activities alongside academic life.",
     image: "/assets/campus/playground.jpg",
@@ -566,7 +566,7 @@ export const FACILITIES_DATA: Facility[] = [
     id: "stadium",
     name: "Open-Air Theatre / Stadium",
     zone: "Sports, Athletics & Cadet Training",
-    tagline: "Perform • Participate • Celebrate • Connect — Venue for large-scale outdoor events",
+    tagline: "Perform • Participate • Celebrate • Connect - Venue for large-scale outdoor events",
     description:
       "The campus provides an open-air space for large-scale outdoor activities, events and student gatherings. It can be utilized for cultural programmes, celebrations, sports activities, competitions, performances and college functions, providing students with a lively platform to participate and showcase their talents.",
     image: "/assets/campus/stadium.jpg",
@@ -594,7 +594,7 @@ export const FACILITIES_DATA: Facility[] = [
     id: "iic",
     name: "Institution's Innovation Council (IIC)",
     zone: "Academic Commons & Innovation",
-    tagline: "Think • Innovate • Create • Transform — Nurturing innovation, creativity and enterprise",
+    tagline: "Think • Innovate • Create • Transform - Nurturing innovation, creativity and enterprise",
     description:
       "The Institution’s Innovation Council (IIC) at Universal College, Patran provides a dedicated platform for students and faculty to nurture innovation, creativity and entrepreneurial thinking. It encourages students to develop new ideas, identify real-life problems and explore practical solutions through workshops, awareness programmes, idea-generation activities and entrepreneurship initiatives.",
     image: "/assets/campus/college-lab-students.jpg",

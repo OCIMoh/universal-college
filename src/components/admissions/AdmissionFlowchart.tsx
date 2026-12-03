@@ -32,7 +32,7 @@ export default function AdmissionFlowchart() {
             From Inquiry<br />to Enrolment.
           </h2>
           <p className="text-base text-neutral-500 font-light leading-relaxed max-w-md">
-            A four-stage journey designed for clarity — no hidden fees, no administrative ambiguity. Click any stage below to explore it.
+            A four-stage journey designed for clarity - no hidden fees, no administrative ambiguity. Click any stage below to explore it.
           </p>
         </div>
       </div>
@@ -45,9 +45,8 @@ export default function AdmissionFlowchart() {
               <button
                 key={s.stepNumber}
                 onClick={() => setActive(idx)}
-                className={`group relative py-5 px-3 text-left border-r last:border-r-0 border-black/10 transition-colors duration-200 ${
-                  active === idx ? "bg-neutral-950 text-white" : "bg-white text-neutral-600 hover:bg-neutral-50"
-                }`}
+                className={`group relative py-5 px-3 text-left border-r last:border-r-0 border-black/10 transition-colors duration-200 ${active === idx ? "bg-neutral-950 text-white" : "bg-white text-neutral-600 hover:bg-neutral-50"
+                  }`}
               >
                 {/* Step indicator */}
                 <div className={`text-[10px] font-mono tracking-[0.25em] uppercase mb-2 ${active === idx ? "text-emerald-400" : "text-neutral-400 group-hover:text-emerald-700"}`}>
@@ -66,7 +65,7 @@ export default function AdmissionFlowchart() {
         </div>
       </div>
 
-      {/* Active step detail — two column */}
+      {/* Active step detail - two column */}
       <div className="max-w-7xl mx-auto px-6 md:px-12 py-16">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
           {/* Left: content */}
@@ -96,7 +95,7 @@ export default function AdmissionFlowchart() {
               </div>
             </div>
 
-            {/* Requirements — clean list, no grid */}
+            {/* Requirements - clean list, no grid */}
             <div>
               <span className="text-[10px] font-mono tracking-widest uppercase text-neutral-400 font-semibold block mb-4">
                 Stage Checkpoints
@@ -137,7 +136,7 @@ export default function AdmissionFlowchart() {
                 </span>
                 <p className="text-xs text-white/85 font-light">{visual.caption}</p>
               </div>
-              {/* Stage number — large, bottom right */}
+              {/* Stage number - large, bottom right */}
               <div className="absolute top-5 right-5 text-[64px] font-bold font-mono text-white/10 leading-none select-none">
                 {step.stepNumber}
               </div>
@@ -155,7 +154,7 @@ export default function AdmissionFlowchart() {
             className="flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-neutral-400 hover:text-neutral-900 disabled:opacity-20 disabled:cursor-not-allowed transition-colors"
           >
             <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
-              <path d="M9 2L4 7L9 12" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+              <path d="M9 2L4 7L9 12" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
             Previous
           </button>
@@ -165,9 +164,8 @@ export default function AdmissionFlowchart() {
               <button
                 key={i}
                 onClick={() => setActive(i)}
-                className={`transition-all duration-200 rounded-full ${
-                  active === i ? "w-6 h-1.5 bg-emerald-600" : "w-1.5 h-1.5 bg-neutral-300 hover:bg-neutral-400"
-                }`}
+                className={`transition-all duration-200 rounded-full ${active === i ? "w-6 h-1.5 bg-emerald-600" : "w-1.5 h-1.5 bg-neutral-300 hover:bg-neutral-400"
+                  }`}
               />
             ))}
           </div>
@@ -179,7 +177,7 @@ export default function AdmissionFlowchart() {
           >
             Next
             <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
-              <path d="M5 2L10 7L5 12" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+              <path d="M5 2L10 7L5 12" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
           </button>
         </div>

@@ -24,7 +24,7 @@ export default function HomeStatsStrip() {
 
   useEffect(() => {
     const ctx = gsap.context(() => {
-      // Animate the number counter feeling — line by line
+      // Animate the number counter feeling - line by line
       gsap.fromTo(
         ".stat-item",
         { opacity: 0, y: 24 },
@@ -76,7 +76,7 @@ export default function HomeStatsStrip() {
           <span className="h-px flex-1 bg-black/10 stat-divider origin-right" />
         </div>
 
-        {/* Stats — pure typography, no cards */}
+        {/* Stats - pure typography, no cards */}
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-0 divide-x divide-black/10">
           {STATS.map((stat) => (
             <div
@@ -85,11 +85,10 @@ export default function HomeStatsStrip() {
             >
               {/* Number */}
               <div
-                className={`text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight leading-none mb-3 font-mono transition-colors duration-300 ${
-                  stat.accent
+                className={`text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight leading-none mb-3 font-mono transition-colors duration-300 ${stat.accent
                     ? "text-emerald-600 group-hover:text-emerald-500"
                     : "text-neutral-900 group-hover:text-emerald-700"
-                }`}
+                  }`}
               >
                 {stat.number}
               </div>

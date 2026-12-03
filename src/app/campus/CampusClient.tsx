@@ -25,7 +25,7 @@ export default function CampusClient() {
       <SubpageHero
         kicker="Established 2014 • Patran Campus Infrastructure"
         title="Campus & Facilities"
-        subtitle="At Universal College, Patran, we see infrastructure as more than buildings, rooms and facilities. A progressive campus is an evolving learning environment—one that responds to changing educational needs, emerging technologies and the aspirations of its students."
+        subtitle="At Universal College, Patran, we see infrastructure as more than buildings, rooms and facilities. A progressive campus is an evolving learning environment-one that responds to changing educational needs, emerging technologies and the aspirations of its students."
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "Campus & Facilities" },

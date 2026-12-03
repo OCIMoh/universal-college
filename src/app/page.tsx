@@ -152,7 +152,7 @@ export default function Home() {
             Discover Your Path
           </h1>
           <p className="hero-subtitle opacity-0 text-lg md:text-2xl font-light opacity-90 max-w-2xl mx-auto">
-            Universal College Patran — Serving all sections of society with value-based multidisciplinary education.
+            Universal College Patran - Serving all sections of society with value-based multidisciplinary education.
           </p>
         </div>
       </section>
@@ -171,11 +171,10 @@ export default function Home() {
 
       {/* Global Fixed Visit Campus Button across entire website (bottom right) */}
       <div
-        className={`fixed bottom-6 right-6 z-50 transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] ${
-          isTourOpen || isFooterVisible
+        className={`fixed bottom-6 right-6 z-50 transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] ${isTourOpen || isFooterVisible
             ? "opacity-0 pointer-events-none translate-y-8 scale-90 blur-sm"
             : "opacity-100 pointer-events-auto translate-y-0 scale-100 blur-0"
-        }`}
+          }`}
       >
         <button
           onClick={openTour}
@@ -219,7 +218,7 @@ export default function Home() {
         <p className="text-xl max-w-2xl mx-auto leading-relaxed text-gray-700 mb-16">
           Established in 2014 by S. Baljeet Singh under the Dashmesh Charitable Trust, Universal College has grown from 7 courses to a thriving multidisciplinary campus. Our vision is to produce human intellectual capital of international standards while maintaining deep roots in our community.
         </p>
-        
+
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 w-full max-w-5xl">
           <div className="relative h-[400px] rounded-xl overflow-hidden group">
             <Image src="/assets/campus/people-courtyard.webp" alt="Courtyard" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover transition-transform duration-700 group-hover:scale-105" />

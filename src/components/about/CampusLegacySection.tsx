@@ -26,13 +26,13 @@ const AFFILIATIONS = [
   },
   ...(SHOW_NIOS
     ? [
-        {
-          name: "National Institute of Open Schooling (NIOS)",
-          city: "New Delhi",
-          type: "Skill & Alternative Pathways",
-          badge: "Govt. of India",
-        },
-      ]
+      {
+        name: "National Institute of Open Schooling (NIOS)",
+        city: "New Delhi",
+        type: "Skill & Alternative Pathways",
+        badge: "Govt. of India",
+      },
+    ]
     : []),
   {
     name: "AICTE & UGC Frameworks",
@@ -162,7 +162,7 @@ export default function CampusLegacySection() {
                 </div>
               </div>
               <p className="text-xs font-mono text-white/50 tracking-wider uppercase">
-                Universal College, Patran — Creating a legacy for today, building possibilities for tomorrow.
+                Universal College, Patran - Creating a legacy for today, building possibilities for tomorrow.
               </p>
             </div>
           </div>

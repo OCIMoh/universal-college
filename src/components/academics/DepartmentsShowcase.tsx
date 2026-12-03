@@ -45,11 +45,10 @@ export default function DepartmentsShowcase({ onSelectCourse }: DepartmentsShowc
                 key={dept.id}
                 type="button"
                 onClick={() => setActiveTab(dept.id)}
-                className={`px-3 py-1.5 sm:px-3.5 sm:py-1.5 rounded-full text-[11px] sm:text-xs font-mono font-medium whitespace-nowrap transition-all duration-200 cursor-pointer flex items-center gap-1.5 ${
-                  isActive
+                className={`px-3 py-1.5 sm:px-3.5 sm:py-1.5 rounded-full text-[11px] sm:text-xs font-mono font-medium whitespace-nowrap transition-all duration-200 cursor-pointer flex items-center gap-1.5 ${isActive
                     ? "bg-white text-neutral-950 font-bold shadow-md"
                     : "text-white/60 hover:text-white hover:bg-white/[0.08] border border-white/10"
-                }`}
+                  }`}
               >
                 <span className={`text-[10px] font-mono ${isActive ? "text-neutral-500 font-bold" : "text-white/40"}`}>
                   0{idx + 1}
@@ -91,7 +90,7 @@ export default function DepartmentsShowcase({ onSelectCourse }: DepartmentsShowc
               <ul className="space-y-2 text-xs font-mono text-white/80">
                 {currentDept.associatedLabs.map((lab, i) => (
                   <li key={i} className="flex items-start gap-2.5">
-                    <span className="text-emerald-400 font-bold">—</span>
+                    <span className="text-emerald-400 font-bold">-</span>
                     <span className="leading-relaxed">{lab}</span>
                   </li>
                 ))}

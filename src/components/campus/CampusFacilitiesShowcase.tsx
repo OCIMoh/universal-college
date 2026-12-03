@@ -31,7 +31,7 @@ export default function CampusFacilitiesShowcase() {
             </h2>
           </div>
           <p className="text-sm md:text-base text-black/60 font-sans max-w-md leading-relaxed">
-            Every part of our campus has a purpose—to make learning more comfortable, practical, inclusive and engaging for every scholar.
+            Every part of our campus has a purpose-to make learning more comfortable, practical, inclusive and engaging for every scholar.
           </p>
         </div>
 
@@ -39,11 +39,10 @@ export default function CampusFacilitiesShowcase() {
         <div className="flex flex-wrap gap-2 md:gap-3 mb-16 pb-6 border-b border-black/10">
           <button
             onClick={() => setSelectedZone("ALL")}
-            className={`px-4 py-2.5 font-mono text-xs tracking-wider uppercase transition-all duration-200 border ${
-              selectedZone === "ALL"
+            className={`px-4 py-2.5 font-mono text-xs tracking-wider uppercase transition-all duration-200 border ${selectedZone === "ALL"
                 ? "bg-black text-white border-black shadow-sm"
                 : "bg-white text-black/70 border-black/10 hover:border-black/30 hover:text-black"
-            }`}
+              }`}
           >
             All Spaces ({FACILITIES_DATA.length})
           </button>
@@ -52,11 +51,10 @@ export default function CampusFacilitiesShowcase() {
             <button
               key={zone.name}
               onClick={() => setSelectedZone(zone.name)}
-              className={`px-4 py-2.5 font-mono text-xs tracking-wider uppercase transition-all duration-200 border ${
-                selectedZone === zone.name
+              className={`px-4 py-2.5 font-mono text-xs tracking-wider uppercase transition-all duration-200 border ${selectedZone === zone.name
                   ? "bg-black text-white border-black shadow-sm"
                   : "bg-white text-black/70 border-black/10 hover:border-black/30 hover:text-black"
-              }`}
+                }`}
             >
               <span>{zone.name}</span>
               <span className="ml-1.5 opacity-60 font-sans">({zone.count})</span>
@@ -76,15 +74,13 @@ export default function CampusFacilitiesShowcase() {
                 className="scroll-mt-32 border-b border-black/10 pb-16 md:pb-24 last:border-b-0"
               >
                 <div
-                  className={`grid grid-cols-1 lg:grid-cols-12 gap-8 md:gap-12 items-center ${
-                    isReversed ? "lg:grid-flow-dense" : ""
-                  }`}
+                  className={`grid grid-cols-1 lg:grid-cols-12 gap-8 md:gap-12 items-center ${isReversed ? "lg:grid-flow-dense" : ""
+                    }`}
                 >
                   {/* Image Column */}
                   <div
-                    className={`lg:col-span-6 ${
-                      isReversed ? "lg:col-start-7" : ""
-                    }`}
+                    className={`lg:col-span-6 ${isReversed ? "lg:col-start-7" : ""
+                      }`}
                   >
                     <div className="relative aspect-[4/3] w-full overflow-hidden bg-neutral-100 group border border-black/10 shadow-sm">
                       <Image
@@ -121,9 +117,8 @@ export default function CampusFacilitiesShowcase() {
 
                   {/* Editorial Text Column */}
                   <div
-                    className={`lg:col-span-6 flex flex-col justify-between ${
-                      isReversed ? "lg:col-start-1" : ""
-                    }`}
+                    className={`lg:col-span-6 flex flex-col justify-between ${isReversed ? "lg:col-start-1" : ""
+                      }`}
                   >
                     <div>
                       {/* Sub-header */}

@@ -13,7 +13,7 @@ const FOCUS_AREAS = [
   { id: "digital", label: "Digital Awareness & Modern Tools", icon: "terminal" },
   { id: "communication", label: "Communication & Articulation", icon: "forum" },
   { id: "creativity", label: "Creativity & Lateral Thinking", icon: "lightbulb" },
-  // Hidden by default — revealed on expand
+  // Hidden by default - revealed on expand
   { id: "leadership", label: "Leadership & Initiative", icon: "military_tech" },
   { id: "teamwork", label: "Teamwork & Collaboration", icon: "groups" },
   { id: "sports", label: "Sports & Physical Fitness", icon: "sports_score" },
@@ -152,7 +152,7 @@ export default function WelcomeFocusSection() {
           </div>
         </div>
 
-        {/* 13 Focus Points — Progressive Reveal */}
+        {/* 13 Focus Points - Progressive Reveal */}
         <div className="pt-8 border-t border-black/10">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
             <div>
@@ -175,7 +175,7 @@ export default function WelcomeFocusSection() {
             ))}
           </div>
 
-          {/* Collapsible remaining 7 — hidden initially */}
+          {/* Collapsible remaining 7 - hidden initially */}
           <div
             ref={hiddenRef}
             className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-5 overflow-hidden"

@@ -71,7 +71,7 @@ export default function LeaderMessageModal({
             {leader.quote}
           </blockquote>
           <span className="text-xs font-mono text-white/50 block mt-3">
-            — {leader.name}, {leader.role}
+            - {leader.name}, {leader.role}
           </span>
         </div>
 

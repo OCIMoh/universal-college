@@ -176,7 +176,7 @@ export default function PhilosophySymbolismSection() {
                 Institutional Motto
               </span>
               <p className="text-editorial text-lg md:text-xl font-bold text-white italic">
-                “From Patran to the World — Inspiring Minds, Building Futures.”
+                “From Patran to the World - Inspiring Minds, Building Futures.”
               </p>
             </div>
           </div>

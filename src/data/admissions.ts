@@ -1,5 +1,5 @@
 /**
- * Universal College, Patran — Admissions & Scholarships Official Master Dataset
+ * Universal College, Patran - Admissions & Scholarships Official Master Dataset
  * Sources: "site map content.docx.pdf" (Page 16), "one.md" (Section 4 & 15), and College Regulations.
  */
 

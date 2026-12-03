@@ -4,7 +4,7 @@ import { useEffect, useRef } from "react";
 import Image from "next/image";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { COURSE_DETAILS, CourseDetail, SHOW_ITI,SHOW_NIOS } from "@/data/courses";
+import { COURSE_DETAILS, CourseDetail, SHOW_ITI, SHOW_NIOS } from "@/data/courses";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -50,7 +50,7 @@ export default function HorizontalPrograms({ onSelectCourse }: HorizontalProgram
       if (horizontalRef.current && horizontalWrapperRef.current) {
         const sections = gsap.utils.toArray<HTMLElement>(".horizontal-panel");
         const totalPanels = sections.length;
-        
+
         // Dedicated scroll buffer (225px - decreased by 75%) so the client has a brief pause before horizontal movement
         const holdDistance = 225;
         const scrollDistance = () => window.innerWidth * (totalPanels - 1) + holdDistance;
@@ -91,7 +91,7 @@ export default function HorizontalPrograms({ onSelectCourse }: HorizontalProgram
       className="relative h-screen w-full flex items-center overflow-hidden bg-[#0c0d12]"
     >
       <div ref={horizontalRef} className={`horizontal-scroll-container h-full ${SHOW_ITI ? "w-[400vw]" : "w-[300vw]"} flex flex-row`}>
-        
+
         {/* ================= PANEL 0: ARCHITECTURAL INTRO COVER ================= */}
         <div className="horizontal-panel w-screen h-full shrink-0 relative flex items-center p-8 sm:p-12 md:p-20 overflow-hidden">
           {/* Authentic Campus Paths Background with Directional Architectural Gradient */}
@@ -125,8 +125,8 @@ export default function HorizontalPrograms({ onSelectCourse }: HorizontalProgram
               </h2>
               <p className="text-sm sm:text-base md:text-lg text-white/70 font-light max-w-xl font-sans leading-relaxed">
                 {SHOW_ITI
-                  ? "From state university degrees to certified industrial trades and flexible open learning—four structured pedagogical streams unified under one institutional roof."
-                  : "From state university degrees to flexible open university diplomas and certified vocational skills—three structured pedagogical streams unified under one institutional roof."}
+                  ? "From state university degrees to certified industrial trades and flexible open learning-four structured pedagogical streams unified under one institutional roof."
+                  : "From state university degrees to flexible open university diplomas and certified vocational skills-three structured pedagogical streams unified under one institutional roof."}
               </p>
             </div>
 
@@ -356,13 +356,13 @@ export default function HorizontalPrograms({ onSelectCourse }: HorizontalProgram
                 { id: "psou_nanny", name: "Diploma in Nanny Care", dur: "1 Year" },
                 ...(SHOW_NIOS
                   ? [
-                      { id: "nios_community_health", name: "Community Health Worker", dur: "1 Year" },
-                      { id: "nios_elderly_care", name: "Care of Elderly", dur: "1 Year" },
-                    ]
+                    { id: "nios_community_health", name: "Community Health Worker", dur: "1 Year" },
+                    { id: "nios_elderly_care", name: "Care of Elderly", dur: "1 Year" },
+                  ]
                   : [
-                      { id: "psou_bca", name: "BCA (PSOU Flexible)", dur: "4 Years" },
-                      { id: "psou_bcom", name: "B.Com Accounting & Taxation", dur: "4 Years" },
-                    ]),
+                    { id: "psou_bca", name: "BCA (PSOU Flexible)", dur: "4 Years" },
+                    { id: "psou_bcom", name: "B.Com Accounting & Taxation", dur: "4 Years" },
+                  ]),
                 { id: "psou_beauty", name: "Beauty & Wellness Certificate", dur: "1 Year" },
                 { id: "psou_ai_ds", name: "Diploma in AI & Data Science", dur: "1 Year" },
               ].map((item) => (
