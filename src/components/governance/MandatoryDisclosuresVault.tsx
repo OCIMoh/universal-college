@@ -2,71 +2,13 @@
 
 import { MANDATORY_DISCLOSURES } from "@/data/governanceData";
 import {
-  Building2,
-  ShieldCheck,
-  Landmark,
   CheckCircle2,
 } from "@/components/common/Icons";
 
 export default function MandatoryDisclosuresVault() {
-
   return (
-    <section id="disclosures" className="relative w-full py-20 px-6 md:px-12 bg-[#f9f9f7] text-[#1a1a1a] border-b border-black/10 overflow-hidden">
-      <div className="max-w-7xl mx-auto space-y-20 relative z-10">
-        {/* ================= SECTION HEADER ================= */}
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-10 pb-12 border-b border-black/10">
-          <div className="max-w-3xl space-y-6">
-            <h2 className="text-editorial text-4xl sm:text-6xl md:text-7xl font-bold tracking-tight text-[#111111] leading-[1.06]">
-              Mandatory Disclosures.
-            </h2>
-
-            <p className="text-base sm:text-lg text-neutral-600 font-light leading-relaxed max-w-2xl">
-              In full compliance with central and state regulatory mandates, official institutional land titles, society registrations, university affiliation orders, and RTI records are maintained in the public domain.
-            </p>
-          </div>
-
-          <div className="flex items-center gap-4 font-mono text-xs text-neutral-600 bg-white border border-black/10 px-4 py-2.5 rounded-full shadow-sm">
-            <ShieldCheck className="w-4 h-4 text-emerald-600" />
-            <span>Verified for Academic Session 2026–27</span>
-          </div>
-        </div>
-
-        {/* ================= PHYSICAL LAND & BUILDING ASSETS DOSSIER ================= */}
-        <div className="rounded-2xl border border-black/10 bg-white p-8 md:p-10 space-y-6 shadow-sm">
-          <div className="flex items-center gap-3 border-b border-black/10 pb-4">
-            <Building2 className="w-5 h-5 text-emerald-700" />
-            <h3 className="font-serif font-bold text-xl sm:text-2xl text-neutral-900">
-              Campus Land &amp; Infrastructure
-            </h3>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 font-mono text-xs">
-            <div className="p-4 rounded-xl border border-black/10 bg-[#fbfbfa] space-y-1">
-              <span className="text-neutral-500 text-[10px] uppercase block">Built-Up Instructional Area</span>
-              <span className="text-neutral-900 font-bold block text-sm">30,000+ Sq. Ft.</span>
-              <span className="text-neutral-500 text-[11px]">Dedicated Academic Blocks</span>
-            </div>
-
-            <div className="p-4 rounded-xl border border-black/10 bg-[#fbfbfa] space-y-1">
-              <span className="text-neutral-500 text-[10px] uppercase block">Land Title &amp; Tenure</span>
-              <span className="text-neutral-900 font-bold block text-sm">Clear Owned Title</span>
-              <span className="text-neutral-500 text-[11px]">Dashmesh Charitable Trust</span>
-            </div>
-
-            <div className="p-4 rounded-xl border border-black/10 bg-[#fbfbfa] space-y-1">
-              <span className="text-neutral-500 text-[10px] uppercase block">Safety &amp; Fire NOC</span>
-              <span className="text-emerald-700 font-bold block text-sm">Certified Compliant</span>
-              <span className="text-neutral-500 text-[11px]">Punjab Fire &amp; Safety Services</span>
-            </div>
-
-            <div className="p-4 rounded-xl border border-black/10 bg-[#fbfbfa] space-y-1">
-              <span className="text-neutral-500 text-[10px] uppercase block">Universal Accessibility</span>
-              <span className="text-neutral-900 font-bold block text-sm">100% Ramp Access</span>
-              <span className="text-neutral-500 text-[11px]">Barrier-Free Campus Architecture</span>
-            </div>
-          </div>
-        </div>
-
+    <section id="disclosures" className="relative w-full py-16 px-6 md:px-12 bg-[#f9f9f7] text-[#1a1a1a] border-b border-black/10 overflow-hidden">
+      <div className="max-w-7xl mx-auto relative z-10">
         {/* ================= REGULATORY ACCREDITATION RECORDS LEDGER ================= */}
         <div className="space-y-6">
           <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 border-b border-black/10 pb-4">
@@ -113,40 +55,6 @@ export default function MandatoryDisclosuresVault() {
                 </div>
               </div>
             ))}
-          </div>
-        </div>
-
-        {/* ================= RIGHT TO INFORMATION (RTI) ACT OVERSIGHT ================= */}
-        <div className="rounded-2xl border border-black/10 bg-white p-8 md:p-10 space-y-6 shadow-sm">
-          <div className="flex flex-col md:flex-row md:items-start justify-between gap-6">
-            <div className="space-y-3 max-w-2xl">
-              <div className="flex items-center gap-2 text-emerald-800 text-xs font-mono uppercase tracking-widest font-semibold">
-                <Landmark className="w-4 h-4 text-emerald-700" />
-                <span>Right to Information Act, 2005</span>
-              </div>
-              <h3 className="font-serif font-bold text-2xl sm:text-3xl text-neutral-900">
-                RTI Officers
-              </h3>
-              <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed font-light">
-                Citizens and stakeholders may submit information requests regarding sanctioned courses, faculty rosters, institutional policies, and statutory approvals under the provisions of the RTI Act.
-              </p>
-            </div>
-
-            <div className="flex flex-col sm:flex-row items-stretch gap-4 font-mono text-xs shrink-0">
-              <div className="p-4 rounded-xl border border-black/10 bg-[#fbfbfa] space-y-1">
-                <span className="text-[10px] uppercase text-neutral-500 block">Public Information Officer (PIO)</span>
-                <span className="text-neutral-900 font-bold block text-sm">Er. Yadwinder Singh</span>
-                <span className="text-neutral-500 text-[11px] block">Principal, Universal College</span>
-                <span className="text-emerald-800 block pt-1 font-bold">+91-98886-78516</span>
-              </div>
-
-              <div className="p-4 rounded-xl border border-black/10 bg-[#fbfbfa] space-y-1">
-                <span className="text-[10px] uppercase text-neutral-500 block">First Appellate Authority (FAA)</span>
-                <span className="text-neutral-900 font-bold block text-sm">Dr. Amrish Dhawan</span>
-                <span className="text-neutral-500 text-[11px] block">Director, Universal College</span>
-                <span className="text-emerald-800 block pt-1 font-bold">+91-97791-46689</span>
-              </div>
-            </div>
           </div>
         </div>
       </div>

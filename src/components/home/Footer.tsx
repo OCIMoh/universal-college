@@ -108,7 +108,7 @@ export default function Footer({ onSelectGovernance, onNavigateToTour }: FooterP
                 </Link>
               </li>
               <li>
-                <Link href="/governance" className="hover:text-emerald-300 transition-colors flex items-center gap-1.5">
+                <Link href="/iqac" className="hover:text-emerald-300 transition-colors flex items-center gap-1.5">
                   <span className="text-emerald-500 text-xs">›</span>
                   <span>Governance & Institutional Cells</span>
                 </Link>
@@ -176,7 +176,7 @@ export default function Footer({ onSelectGovernance, onNavigateToTour }: FooterP
               </li>
               <li className="pt-2">
                 <Link
-                  href="/governance"
+                  href="/iqac"
                   className="text-xs font-mono text-emerald-400 hover:text-emerald-300 flex items-center gap-1"
                 >
                   <span>All 9 Committees</span>
@@ -268,7 +268,7 @@ export default function Footer({ onSelectGovernance, onNavigateToTour }: FooterP
             © 2026 Universal College Patran (Dashmesh Charitable Trust). All Rights Reserved.
           </div>
           <div className="flex items-center gap-4">
-            <Link href="/governance" className="hover:text-white transition-colors">
+            <Link href="/iqac" className="hover:text-white transition-colors">
               Mandatory Disclosures
             </Link>
             <span>•</span>

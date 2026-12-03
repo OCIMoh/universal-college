@@ -8,8 +8,6 @@ import CampusTourOverlay from "@/components/home/CampusTourOverlay";
 import GovernanceModal from "@/components/GovernanceModal";
 import AdmissionCtaBanner from "@/components/home/AdmissionCtaBanner";
 import GoverningBodySection from "@/components/governance/GoverningBodySection";
-import StatutoryCommitteesDirectory from "@/components/governance/StatutoryCommitteesDirectory";
-import GrievanceRedressalPortal from "@/components/governance/GrievanceRedressalPortal";
 import IqacQualityFramework from "@/components/governance/IqacQualityFramework";
 import MandatoryDisclosuresVault from "@/components/governance/MandatoryDisclosuresVault";
 import type { GovernanceSection } from "@/data/governance";
@@ -17,7 +15,6 @@ import type { GovernanceSection } from "@/data/governance";
 export default function GovernanceClient() {
   const [selectedGovernance, setSelectedGovernance] = useState<GovernanceSection | null>(null);
   const [isTourOpen, setIsTourOpen] = useState(false);
-  const [grievanceTargetCommitteeId, setGrievanceTargetCommitteeId] = useState<string>("grievance-redressal");
 
   return (
     <main className="relative w-full bg-[#f9f9f7] text-[#1a1a1a]">
@@ -30,7 +27,7 @@ export default function GovernanceClient() {
       {/* Subpage Hero with Authentic Campus Architecture Corridor */}
       <SubpageHero
         title="IQAC & Governance"
-        subtitle="Board of Governors, statutory committees, grievance redressal, NAAC quality criteria, and mandatory public disclosures for Universal College Patran."
+        subtitle="Board of Governors, institutional organogram, mandatory public disclosures, NAAC quality criteria, and IQAC meeting records for Universal College Patran."
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "IQAC" },
@@ -41,21 +38,11 @@ export default function GovernanceClient() {
       {/* 1. Apex Board of Governors & Institutional Organogram */}
       <GoverningBodySection />
 
-      {/* 2. 9 Statutory & Student Support Committees with Full Verbatim Rosters */}
-      <StatutoryCommitteesDirectory
-        onSelectCommitteeForGrievance={(id) => setGrievanceTargetCommitteeId(id)}
-      />
-
-      {/* 3. Formal Online Grievance Redressal & Student Feedback Desk */}
-      <GrievanceRedressalPortal
-        initialCommitteeId={grievanceTargetCommitteeId}
-      />
-
-      {/* 4. Internal Quality Assurance Cell (IQAC) & 7 NAAC Quality Criteria */}
-      <IqacQualityFramework />
-
-      {/* 5. Mandatory Public Disclosures, Regulatory Approvals & RTI Roster */}
+      {/* 2. Mandatory Public Disclosures & Regulatory Approvals */}
       <MandatoryDisclosuresVault />
+
+      {/* 3. Internal Quality Assurance Cell (IQAC), 7 Criteria & Meetings */}
+      <IqacQualityFramework />
 
       {/* 6. Admission CTA Banner */}
       <AdmissionCtaBanner />

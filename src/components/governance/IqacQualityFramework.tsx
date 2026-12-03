@@ -88,7 +88,7 @@ export default function IqacQualityFramework() {
               className="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg border border-black/15 bg-[#f9f9f7] hover:bg-neutral-950 hover:text-white hover:border-neutral-950 text-neutral-800 font-mono text-xs transition-colors w-fit"
             >
               <FileText className="w-3.5 h-3.5" />
-              <span>All Meetings Combined (PDF &bull; 32 MB)</span>
+              <span>Download All Meetings (PDF)</span>
               <ExternalLink className="w-3 h-3 opacity-60" />
             </Link>
           </div>
@@ -104,8 +104,8 @@ export default function IqacQualityFramework() {
                     type="button"
                     onClick={() => setSelectedYear(group.year)}
                     className={`px-3.5 py-1.5 rounded-lg font-mono text-xs transition-all cursor-pointer ${isActive
-                        ? "bg-neutral-950 text-white font-semibold shadow-sm"
-                        : "bg-white text-neutral-600 border border-black/10 hover:text-neutral-950 hover:border-black/25"
+                      ? "bg-neutral-950 text-white font-semibold shadow-sm"
+                      : "bg-white text-neutral-600 border border-black/10 hover:text-neutral-950 hover:border-black/25"
                       }`}
                   >
                     {group.year}

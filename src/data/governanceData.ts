@@ -879,37 +879,37 @@ export const MANDATORY_DISCLOSURES: MandatoryDisclosureRecord[] = [
   },
   ...(SHOW_NIOS
     ? [
-        {
-          category: "National Vocational & Skill Accreditation",
-          title: "NIOS Accredited Study Centre",
-          referenceNo: "NIOS/AI/PB/220185",
-          issuingBody: "National Institute of Open Schooling, Ministry of Education, Govt. of India",
-          validity: "Permanent Centre #220185",
-          highlights: [
-            "Accredited centre for skill vocational courses: Community Health, Nanny Care, Stenography.",
-            "Recognized for secondary & senior secondary bridge certifications.",
-            "Exam center facility for Patran and surrounding educational clusters.",
-          ],
-          downloadLabel: "NIOS Accreditation Certificate",
-        },
-      ]
+      {
+        category: "National Vocational & Skill Accreditation",
+        title: "NIOS Accredited Study Centre",
+        referenceNo: "NIOS/AI/PB/220185",
+        issuingBody: "National Institute of Open Schooling, Ministry of Education, Govt. of India",
+        validity: "Permanent Centre #220185",
+        highlights: [
+          "Accredited centre for skill vocational courses: Community Health, Nanny Care, Stenography.",
+          "Recognized for secondary & senior secondary bridge certifications.",
+          "Exam center facility for Patran and surrounding educational clusters.",
+        ],
+        downloadLabel: "NIOS Accreditation Certificate",
+      },
+    ]
     : []),
   ...(SHOW_ITI
     ? [
-        {
-          category: "Vocational Industrial Training",
-          title: "NCVT & PSBTE & IT Approval (Universal ITI)",
-          referenceNo: "DGT-12/1/2014-TC / PSBTE-PATRAN-ITI",
-          issuingBody: "Directorate General of Training (DGT), Ministry of Skill Development, Govt. of India",
-          validity: "Affiliated Industrial Training Institute",
-          highlights: [
-            "Craftsmen Training Scheme (CTS) trades: Electrician, Plumber, Welder, Diesel Mechanic.",
-            "Modern technical workshop infrastructure with full machinery and safety suites.",
-            "Recognized National Trade Certificate (NTC) examinations.",
-          ],
-          downloadLabel: "DGT / NCVT Affiliation Notification",
-        },
-      ]
+      {
+        category: "Vocational Industrial Training",
+        title: "NCVT & PSBTE & IT Approval (Universal ITI)",
+        referenceNo: "DGT-12/1/2014-TC / PSBTE-PATRAN-ITI",
+        issuingBody: "Directorate General of Training (DGT), Ministry of Skill Development, Govt. of India",
+        validity: "Affiliated Industrial Training Institute",
+        highlights: [
+          "Craftsmen Training Scheme (CTS) trades: Electrician, Plumber, Welder, Diesel Mechanic.",
+          "Modern technical workshop infrastructure with full machinery and safety suites.",
+          "Recognized National Trade Certificate (NTC) examinations.",
+        ],
+        downloadLabel: "DGT / NCVT Affiliation Notification",
+      },
+    ]
     : []),
   {
     category: "Public Information Act",
@@ -991,5 +991,10 @@ export const IQAC_MEETINGS: IqacMeetingYear[] = [
       { label: "22nd Meeting", date: "05 June 2023", pdfUrl: "/docs/iqac/meeting-22.pdf" },
       { label: "23rd Meeting", date: "02 Oct 2023", pdfUrl: "/docs/iqac/meeting-23.pdf" },
     ],
+  },
+  {
+    year: "IQAC 2024",
+    meetings: [],
+    note: "Coming Soon!",
   },
 ];
