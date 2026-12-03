@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { SHOW_NIOS } from "@/data/courses";
@@ -26,14 +26,33 @@ const ACADEMIC_PORTALS: NavItem[] = [
 const COMMUNITY_PORTALS: NavItem[] = [
   { title: "Campus", subtitle: "19 Specialized Labs", href: "/campus" },
   { title: "Events & Life", subtitle: "Cultural, Sports & Workshops", href: "/events" },
-  { title: "Governance", subtitle: "Governing Body & Cells", href: "/governance" },
+  { title: "IQAC", subtitle: "Quality & Governance", href: "/iqac" },
   { title: "Faculty", subtitle: "55 Academic Staff", href: "/faculty" },
   { title: "Contact Us", subtitle: "Helplines & Coordinates", href: "/contact" },
+];
+
+const RESULT_PORTALS = [
+  {
+    shortTitle: "MRSPTU",
+    fullTitle: "Maharaja Ranjit Singh Punjab Technical University",
+    href: "https://www.mrsstuexam.com/",
+  },
+  {
+    shortTitle: "PSOU",
+    fullTitle: "Jagat Guru Nanak Dev Punjab State Open University, Patiala",
+    href: "https://student.psou.ac.in/Login",
+  },
 ];
 
 export default function NavigationDock({ isOpen, onClose }: NavigationDockProps) {
   const pathname = usePathname();
   const dockRef = useRef<HTMLDivElement>(null);
+  const [resultsOpen, setResultsOpen] = useState(false);
+
+  // Reset Results submenu when dock closes
+  useEffect(() => {
+    if (!isOpen) setResultsOpen(false);
+  }, [isOpen]);
 
   // Close on ESC
   useEffect(() => {
@@ -121,6 +140,79 @@ export default function NavigationDock({ isOpen, onClose }: NavigationDockProps)
               </Link>
             );
           })}
+
+          {/* Expandable Results Portal Item */}
+          <div>
+            <button
+              type="button"
+              onClick={() => setResultsOpen((prev) => !prev)}
+              aria-expanded={resultsOpen}
+              className={`w-full text-left group px-2 py-1.5 sm:px-2.5 sm:py-2 rounded-xl flex items-center justify-between transition-all duration-150 cursor-pointer ${
+                resultsOpen
+                  ? "bg-white/10 border border-emerald-500/30 text-emerald-300"
+                  : "hover:bg-white/[0.08] border border-transparent text-white/85 hover:text-white"
+              }`}
+            >
+              <div className="min-w-0 pr-1">
+                <h4
+                  className={`font-serif text-[12.5px] sm:text-sm tracking-tight leading-snug transition-colors truncate ${
+                    resultsOpen ? "text-emerald-300 font-medium" : "text-white/90 group-hover:text-emerald-300"
+                  }`}
+                >
+                  Results
+                </h4>
+                <p className="text-[9px] sm:text-[9.5px] font-mono text-white/40 group-hover:text-white/60 truncate leading-tight">
+                  University Result Portals
+                </p>
+              </div>
+
+              <svg
+                className={`w-3 h-3 transition-transform duration-200 flex-shrink-0 ${
+                  resultsOpen
+                    ? "rotate-90 text-emerald-400"
+                    : "text-white/30 group-hover:text-emerald-400"
+                }`}
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 5l7 7-7 7" />
+              </svg>
+            </button>
+
+            {resultsOpen && (
+              <div className="mt-1 ml-2 pl-2.5 border-l border-white/15 space-y-1">
+                {RESULT_PORTALS.map((portal) => (
+                  <a
+                    key={portal.href}
+                    href={portal.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={onClose}
+                    title={portal.fullTitle}
+                    className="group flex items-center justify-between gap-2 px-2 py-1.5 rounded-lg hover:bg-white/[0.08] transition-colors"
+                  >
+                    <div className="min-w-0">
+                      <span className="text-[11px] font-mono font-semibold text-emerald-300 block leading-tight">
+                        {portal.shortTitle}
+                      </span>
+                      <span className="text-[9px] font-mono text-white/45 group-hover:text-white/70 block truncate">
+                        {portal.fullTitle}
+                      </span>
+                    </div>
+                    <svg
+                      className="w-3 h-3 text-white/35 group-hover:text-emerald-400 flex-shrink-0"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                    </svg>
+                  </a>
+                ))}
+              </div>
+            )}
+          </div>
         </div>
 
         {/* Column 2: Campus & Governance */}
@@ -167,6 +259,7 @@ export default function NavigationDock({ isOpen, onClose }: NavigationDockProps)
               </Link>
             );
           })}
+
         </div>
       </div>
 
